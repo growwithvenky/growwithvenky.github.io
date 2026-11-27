@@ -127,7 +127,8 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .hstats span{display:block;font-size:14px;font-weight:700}
 .hero .soc{margin-top:30px;justify-content:flex-end}
 .wall{margin-top:auto;padding:64px 0 80px;transform:rotate(-4deg) scale(1.1);display:grid;gap:18px}
-.row{display:flex;gap:18px;width:max-content;will-change:transform}
+.row{display:flex;width:max-content;will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
+.set{display:flex;gap:18px;padding-right:18px;flex:none}
 .row img{width:clamp(210px,22vw,320px);aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:3px solid #0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
 .hero::after{display:none}
 .pop{animation:npop .5s cubic-bezier(.2,.8,.2,1)}@keyframes npop{40%{transform:scale(1.15)}}
@@ -902,7 +903,7 @@ const W=[
 const src=(k,s)=>`img/${k}${s?'-s':''}.webp`;
 $('#tcount').dataset.n=W.length;$('#yr').textContent=new Date().getFullYear();
 const sh=[...W].sort(()=>Math.random()-.5);
-$('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img src="${src(w[0],1)}" alt="" decoding="async">`).join('');return `<div class="row">${imgs}${imgs}</div>`}).join('');
+$('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img src="${src(w[0],1)}" alt="" decoding="async">`).join('');return `<div class="row"><div class="set">${imgs}</div><div class="set">${imgs}</div></div>`}).join('');
 const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','Bundle ₹2499','1:1 mentorship ₹499','Pro AI thumbnail course','High-CTR thumbnails'];
 const kt=kw.map(w=>`<span>${w}</span>`).join('');$('#k1').innerHTML=kt+kt;$('#k2').innerHTML=kt+kt;
 const tile=(i,big)=>`<button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0],!big)}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><br>${esc(W[i][1])}</span></button>`;
@@ -1052,7 +1053,7 @@ if(!G||RM){
     .to(ld,{clipPath:'inset(0 0 100% 0)',duration:.8,ease:'expo.inOut',onComplete:()=>{ld.remove();finish()}})
     .from('#h1 .ch',{yPercent:120,rotateX:-80,opacity:0,duration:1,stagger:.025,ease:'expo.out'},'-=.4')
     .from('.h-in',{y:30,opacity:0,duration:.8,stagger:.08,ease:'power3.out'},'-=.75')
-    .from('#wall .row',{x:i=>i%2?-280:280,opacity:0,duration:1.4,stagger:.1,ease:'power3.out'},'-=1')
+    .from('#wall',{y:80,opacity:0,duration:1.2,ease:'power3.out'},'-=1')
     .from('nav',{y:-80,opacity:0,duration:.6,clearProps:'transform,opacity'},'-=1.2')
     .from('.hstats>div',{scale:0,rotate:i=>[-25,20,-15][i],duration:.7,stagger:.12,ease:'back.out(2)',clearProps:'transform'},'-=1.1')
     .from('.chip',{scale:0,rotate:-20,duration:.6,ease:'back.out(2)',clearProps:'transform'},'-=1');
@@ -1060,7 +1061,8 @@ if(!G||RM){
   const loops=$$('#wall .row').map((r,i)=>gsap.fromTo(r,{xPercent:i%2?-50:0},{xPercent:i%2?0:-50,duration:75+i*15,ease:'none',repeat:-1}));
   const kl=[gsap.to('#k1',{xPercent:-50,duration:24,ease:'none',repeat:-1}),gsap.fromTo('#k2',{xPercent:-50},{xPercent:0,duration:28,ease:'none',repeat:-1})];
   const all=[...loops,...kl];loopsAll=all;
-  ScrollTrigger.create({onUpdate:s=>{if(isStill())return;const v=Math.min(Math.abs(s.getVelocity())/200,6);all.forEach(l=>{gsap.to(l,{timeScale:1+v,duration:.2,overwrite:true});gsap.to(l,{timeScale:1,duration:1.2,delay:.2})})}});
+  const ts={v:1};const applyTs=()=>all.forEach(l=>l.timeScale(ts.v));
+  ScrollTrigger.create({onUpdate:s=>{if(isStill())return;const v=Math.min(Math.abs(s.getVelocity())/250,4);if(1+v<=ts.v)return;gsap.to(ts,{v:1+v,duration:.3,ease:'power1.out',overwrite:true,onUpdate:applyTs,onComplete:()=>gsap.to(ts,{v:1,duration:1.4,ease:'power2.out',onUpdate:applyTs})})}});
   ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onLeave:()=>loops.forEach(l=>l.pause()),onEnterBack:()=>{if(!isStill())loops.forEach(l=>l.resume())}});
   document.addEventListener('visibilitychange',()=>document.hidden?all.forEach(l=>l.pause()):(!isStill()&&all.forEach(l=>l.resume())));
   gsap.to('#wall',{yPercent:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
