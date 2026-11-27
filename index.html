@@ -783,9 +783,8 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
       <span class="kick">Takes 20 seconds</span>
       <h3 id="leadTitle">Send me your details</h3>
       <p class="lead-sub">I'll personally contact you on WhatsApp or email with the next steps.</p>
-      <form name="lead" id="leadForm" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="lead">
-        <p class="hp" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <form name="lead" id="leadForm" method="POST" novalidate>
+                <p class="hp" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="f"><label for="fName">Your name *</label><input id="fName" name="name" autocomplete="name" required aria-describedby="eName"><small class="err" id="eName"></small></div>
         <div class="f2">
           <div class="f"><label for="fPhone">WhatsApp number *</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" required aria-describedby="ePhone"><small class="err" id="ePhone"></small></div>
@@ -1019,10 +1018,14 @@ LF.addEventListener('submit',async e=>{e.preventDefault();$('#fErr').textContent
   const done=()=>{$('#doneTitle').textContent='Thank you, '+nm+'!';$('#leadBody').hidden=true;$('#leadDone').hidden=false;$('#doneClose').focus();LF.reset();
     const r=$('#leadDone');if(G&&!RM)G.from(r.children,{y:24,opacity:0,stagger:.08,duration:.5,ease:'back.out(1.8)'})};
   try{
-    if(PREVIEW){await new Promise(r=>setTimeout(r,700));$('#doneTxt').textContent=LOCALFILE?'You opened the site from your computer, so nothing was sent. The form works once the site is live on Netlify.':'This is the preview copy, so nothing was sent. Once the site is live on Netlify, details sent here reach you instantly.';done();}
-    else{const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(LF)).toString()});
-      if(!res.ok){const er=new Error(res.status);er.status=res.status;throw er}$('#doneTxt').textContent='Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
-  }catch(err){console.warn('Lead form error',err);$('#fErr').textContent=err.status===404?'Sorry, the form isn\'t switched on yet. Please try again later or message me on Instagram.':'Sorry, that didn\'t send. Please check your internet and try again.'}
+    if(PREVIEW){await new Promise(r=>setTimeout(r,700));$('#doneTxt').textContent=LOCALFILE?'You opened the site from your computer, so nothing was sent. The form works once the site is live on GitHub Pages.':'This is the preview copy, so nothing was sent. Once the site is live on GitHub Pages, details sent here reach your email instantly.';done();}
+    else{const fd=new FormData(LF);if(fd.get('bot-field'))throw new Error('bot');
+      const data={_subject:'New lead: '+fd.get('interest')+' — '+fd.get('name'),_template:'table',_captcha:'false',
+        Name:fd.get('name'),WhatsApp:fd.get('phone'),Email:fd.get('email'),'Interested in':fd.get('interest'),Channel:fd.get('channel')||'-',Message:fd.get('message')||'-',Consent:fd.get('consent')?'Yes':'No',Page:location.href,'Sent at':new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})};
+      const res=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const js=await res.json().catch(()=>({}));
+      if(!res.ok||String(js.success)!=='true'){const er=new Error(js.message||res.status);er.status=res.status;throw er}$('#doneTxt').textContent='Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
+  }catch(err){console.warn('Lead form error',err);$('#fErr').textContent='Sorry, that didn\'t send. Please check your internet and try again, or message me on Instagram @venkatesh_sakaray.'}
   finally{btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent='Send my details'}
 });
 
