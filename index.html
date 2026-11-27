@@ -129,7 +129,7 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .wall{margin-top:auto;padding:64px 0 80px;transform:rotate(-4deg) scale(1.1);display:grid;gap:18px}
 .row{display:flex;width:max-content;will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
 .set{display:flex;gap:18px;padding-right:18px;flex:none}
-.row img{width:clamp(210px,22vw,320px);aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:3px solid #0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
+.row img{width:clamp(210px,22vw,320px);height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:3px solid #0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
 .hero::after{display:none}
 .pop{animation:npop .5s cubic-bezier(.2,.8,.2,1)}@keyframes npop{40%{transform:scale(1.15)}}
 /* kinetic band */
@@ -903,7 +903,8 @@ const W=[
 const src=(k,s)=>`img/${k}${s?'-s':''}.webp`;
 $('#tcount').dataset.n=W.length;$('#yr').textContent=new Date().getFullYear();
 const sh=[...W].sort(()=>Math.random()-.5);
-$('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img src="${src(w[0],1)}" alt="" decoding="async">`).join('');return `<div class="row"><div class="set">${imgs}</div><div class="set">${imgs}</div></div>`}).join('');
+$('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img src="${src(w[0],1)}" alt="" loading="eager" fetchpriority="low" width="640" height="360">`).join('');return `<div class="row"><div class="set">${imgs}</div><div class="set">${imgs}</div></div>`}).join('');
+$$('#wall img').forEach(i=>{if(i.decode)i.decode().catch(()=>{})});
 const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','Bundle ₹2499','1:1 mentorship ₹499','Pro AI thumbnail course','High-CTR thumbnails'];
 const kt=kw.map(w=>`<span>${w}</span>`).join('');$('#k1').innerHTML=kt+kt;$('#k2').innerHTML=kt+kt;
 const tile=(i,big)=>`<button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0],!big)}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><br>${esc(W[i][1])}</span></button>`;
