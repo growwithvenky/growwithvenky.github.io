@@ -1058,8 +1058,9 @@ if(!G||RM){
     .from('.hstats>div',{scale:0,rotate:i=>[-25,20,-15][i],duration:.7,stagger:.12,ease:'back.out(2)',clearProps:'transform'},'-=1.1')
     .from('.chip',{scale:0,rotate:-20,duration:.6,ease:'back.out(2)',clearProps:'transform'},'-=1');
   // loops + scroll velocity
-  const loops=$$('#wall .row').map((r,i)=>gsap.fromTo(r,{xPercent:i%2?-50:0},{xPercent:i%2?0:-50,duration:75+i*15,ease:'none',repeat:-1}));
-  const kl=[gsap.to('#k1',{xPercent:-50,duration:24,ease:'none',repeat:-1}),gsap.fromTo('#k2',{xPercent:-50},{xPercent:0,duration:28,ease:'none',repeat:-1})];
+  const marq=(el,sec,rev)=>{el.style.transform='';const a=el.animate([{transform:'translate3d(0,0,0)'},{transform:'translate3d(-50%,0,0)'}],{duration:sec*1000,iterations:Infinity,easing:'linear',direction:rev?'reverse':'normal'});a.resume=()=>a.play();a.timeScale=v=>{a.playbackRate=v};return a};
+  const loops=$$('#wall .row').map((r,i)=>marq(r,75+i*15,i%2));
+  const kl=[marq($('#k1'),24,0),marq($('#k2'),28,1)];
   const all=[...loops,...kl];loopsAll=all;
   const ts={v:1};const applyTs=()=>all.forEach(l=>l.timeScale(ts.v));
   ScrollTrigger.create({onUpdate:s=>{if(isStill())return;const v=Math.min(Math.abs(s.getVelocity())/250,4);if(1+v<=ts.v)return;gsap.to(ts,{v:1+v,duration:.3,ease:'power1.out',overwrite:true,onUpdate:applyTs,onComplete:()=>gsap.to(ts,{v:1,duration:1.4,ease:'power2.out',onUpdate:applyTs})})}});
