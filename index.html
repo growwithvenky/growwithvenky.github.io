@@ -100,7 +100,7 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.12) 1.5px,transparent 1.5px);background-size:72px 72px;pointer-events:none}
 .hero-t{position:relative;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .alert{position:relative;z-index:2}
-.toprow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-bottom:24px}
+.toprow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:10px 0 26px}
 .toprow .chip{margin-bottom:0}
 .soc-top{gap:8px}
 .soc-top a{width:44px;height:44px}
@@ -1053,7 +1053,7 @@ if(!G||RM){
     .to('#loader .in',{y:-24,opacity:0,duration:.3})
     .to(ld,{clipPath:'inset(0 0 100% 0)',duration:.8,ease:'expo.inOut',onComplete:()=>{ld.remove();finish()}})
     .from('#h1 .ch',{yPercent:120,rotateX:-80,opacity:0,duration:1,stagger:.025,ease:'expo.out'},'-=.4')
-    .from('.h-in',{y:30,opacity:0,duration:.8,stagger:.08,ease:'power3.out'},'-=.75')
+    .from('.h-in',{y:30,opacity:0,duration:.8,stagger:.08,ease:'power3.out',clearProps:'transform,opacity'},'-=.75')
     .from('#wall',{y:80,opacity:0,duration:1.2,ease:'power3.out'},'-=1')
     .from('nav',{y:-80,opacity:0,duration:.6,clearProps:'transform,opacity'},'-=1.2')
     .from('.hstats>div',{scale:0,rotate:i=>[-25,20,-15][i],duration:.7,stagger:.12,ease:'back.out(2)',clearProps:'transform'},'-=1.1')
