@@ -1063,8 +1063,6 @@ if(!G||RM){
   const loops=$$('#wall .row').map((r,i)=>marq(r,75+i*15,i%2));
   const kl=[marq($('#k1'),24,0),marq($('#k2'),28,1)];
   const all=[...loops,...kl];loopsAll=all;
-  const ts={v:1};const applyTs=()=>all.forEach(l=>l.timeScale(ts.v));
-  ScrollTrigger.create({onUpdate:s=>{if(isStill())return;const v=Math.min(Math.abs(s.getVelocity())/250,4);if(1+v<=ts.v)return;gsap.to(ts,{v:1+v,duration:.3,ease:'power1.out',overwrite:true,onUpdate:applyTs,onComplete:()=>gsap.to(ts,{v:1,duration:1.4,ease:'power2.out',onUpdate:applyTs})})}});
   ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onLeave:()=>loops.forEach(l=>l.pause()),onEnterBack:()=>{if(!isStill())loops.forEach(l=>l.resume())}});
   document.addEventListener('visibilitychange',()=>document.hidden?all.forEach(l=>l.pause()):(!isStill()&&all.forEach(l=>l.resume())));
   gsap.to('#wall',{yPercent:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
