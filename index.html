@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venkatesh Sakaray — Courses & Thumbnails</title>
+<meta name="description" content="Courses, mentorship and high-CTR YouTube thumbnails by Venkatesh Sakaray. Thumbnails that generated 30M+ views and 44K+ subscribers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: loud, confident creator poster — bold like a thumbnail, clean like a course site
+   IDEA: a printed gig poster / sticker sheet: flat cobalt fields, black ink outlines, stickers slapped on
+   PICTURE: cobalt hero with a tilted wall of black-framed thumbnails and rotated stat stickers
+   COLOUR and TYPE: cobalt #2340ff, white, ink #0a0a0a, sticker yellow #ffe14d; Archivo Black + Space Grotesk
+   LAYOUT: hero → courses → details (monetize, reviews, AI, mentorship) → results → thumbnails → client reviews → pricing → FAQ → contact */
+:root{--cob:#2340ff;--ink0:#0a0a0a;--yel:#ffe14d;--g:#0f9f6e;--sh:#0a0a0a;color-scheme:light;
+  --sbg:#fff;--ink:#0a0a0a;--mute:#3b3f4f;--acc:#2340ff;--card:#fff;--cink:#0a0a0a;--cmute:#4a4f60;--line:#0a0a0a}
+/* section themes */
+.t-blue,#top,.mon,#results,#clients,#contact{--sbg:var(--cob);--ink:#fff;--mute:#e3e8ff;--acc:var(--yel);--sh:#0a0a0a}
+.t-black,#ai,#reel{--sbg:#0a0a0a;--ink:#fff;--mute:#c9cdd8;--acc:var(--yel);--sh:var(--cob)}
+.t-tint,#work,#faq{--sbg:#e9edff;--ink:#0a0a0a;--mute:#3b3f4f;--acc:var(--cob)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink0);font:17px/1.6 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+section,header{background:var(--sbg);color:var(--ink)}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.02em;text-transform:uppercase}
+h2{font-size:clamp(38px,5.6vw,76px)}
+h3{text-transform:none;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(72px,9vw,128px) max(5vw,16px);position:relative;border-top:3px solid #0a0a0a}
+.lead{color:var(--mute);font-size:18px;max-width:60ch;margin:16px 0 0}
+.gt{color:var(--acc)}
+.kick{display:inline-flex;align-items:center;gap:8px;font:700 14px "Space Grotesk",sans-serif;color:#0a0a0a;background:var(--yel);border:3px solid #0a0a0a;padding:5px 14px;border-radius:999px;margin-bottom:20px;box-shadow:3px 3px 0 #0a0a0a;transform:rotate(-2deg)}
+.hl{background-image:linear-gradient(var(--yel),var(--yel));background-repeat:no-repeat;background-size:0% 100%;background-position:0 0;transition:background-size .9s cubic-bezier(.7,0,.2,1),color .3s .3s;padding:0 .18em;font-weight:700;border-radius:4px}
+.hl.on{background-size:100% 100%;color:#0a0a0a}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:12px;text-decoration:none;border:3px solid #0a0a0a;cursor:pointer;font:700 17px "Space Grotesk",sans-serif;box-shadow:5px 5px 0 var(--sh);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s,color .2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--sh)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--sh)}
+.btn-p{background:#0a0a0a;color:#fff}
+.btn-p:hover{background:var(--yel);color:#0a0a0a}
+.btn-o{background:#fff;color:#0a0a0a}
+.btn-o:hover{background:var(--yel)}
+#ai .btn-p,#reel .btn-p,.urgent .btn-p{background:var(--yel);color:#0a0a0a}
+.urgent .btn-p:hover{background:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px;box-shadow:0 0 0 6px #0a0a0a}
+.skip{position:fixed;left:16px;top:-80px;z-index:300;background:var(--yel);color:#0a0a0a;border:3px solid #0a0a0a;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}.skip:focus{top:16px}
+.grain{display:none}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--cob);color:#fff;display:grid;place-items:center;cursor:pointer}
+#loader .in{display:flex;flex-direction:column;align-items:center;gap:14px}
+#loader .pl{width:84px;height:60px;border-radius:16px;background:#ff0000;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;display:grid;place-items:center;animation:beat 1s infinite}
+#loader .pl::after{content:"";border-left:22px solid #fff;border-block:14px solid transparent;margin-left:6px}
+#loader b{font:400 clamp(26px,4.6vw,44px) "Archivo Black",sans-serif;text-transform:uppercase}
+#loader span{font:700 15px "Space Grotesk",sans-serif}
+@keyframes beat{50%{transform:scale(1.08) rotate(-3deg)}}
+#prog{position:fixed;top:0;left:0;height:5px;width:100%;background:var(--yel);border-bottom:2px solid #0a0a0a;transform-origin:0 50%;transform:scaleX(0);z-index:60}
+#cur{position:fixed;left:0;top:0;width:14px;height:14px;border-radius:50%;background:var(--yel);border:2px solid #0a0a0a;pointer-events:none;z-index:150;transform:translate(-50%,-50%);transition:width .25s,height .25s;display:none;align-items:center;justify-content:center;font:700 14px "Space Grotesk",sans-serif;color:#0a0a0a}
+#cur.big{width:84px;height:84px;border-width:3px}#cur.big::after{content:"View"}
+@media(pointer:fine){#cur{display:flex}}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+/* nav */
+nav{position:fixed;inset:12px max(2.5vw,10px) auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-radius:18px;border:3px solid transparent;transition:background .3s,transform .45s cubic-bezier(.7,0,.2,1),border-color .3s,box-shadow .3s;color:#fff}
+nav.solid{background:#fff;color:#0a0a0a;border-color:#0a0a0a;box-shadow:5px 5px 0 #0a0a0a}
+nav.hide{transform:translateY(-140%)}
+.logo{font:400 21px "Archivo Black",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap;letter-spacing:-.02em}
+.logo i{width:38px;height:27px;border-radius:8px;background:#ff0000;border:2.5px solid #0a0a0a;display:grid;place-items:center;flex:none}
+.logo i::after{content:"";border-left:10px solid #fff;border-block:6px solid transparent;margin-left:2px}
+.links{display:flex;gap:2px;align-items:center}
+.links a.u{text-decoration:none;padding:0 12px;height:44px;line-height:44px;font-weight:700;font-size:16px;overflow:hidden;display:block;border-radius:10px}
+.links a.u span{display:inline-block;text-shadow:0 44px 0 currentColor;transition:transform .4s cubic-bezier(.7,0,.2,1)}
+.links a.u:hover span{transform:translateY(-44px)}
+.links .btn{min-height:46px;padding:0 18px;font-size:16px;margin-left:6px;white-space:nowrap;box-shadow:3px 3px 0 #0a0a0a}
+nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
+.ncta .s{display:none}
+.mtog{width:46px;height:46px;border-radius:12px;border:3px solid currentColor;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;flex:none;margin-left:4px}
+.mtog:hover{background:var(--yel);color:#0a0a0a;border-color:#0a0a0a}
+.mtog .i-play{display:none}.still .mtog .i-play{display:block}.still .mtog .i-pause{display:none}
+/* chapter nav */
+.chap{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:45;display:none;flex-direction:column;gap:4px;list-style:none;margin:0;padding:8px 6px;background:#fff;border:3px solid #0a0a0a;border-radius:999px;box-shadow:3px 3px 0 #0a0a0a}
+.chap a{position:relative;display:grid;place-items:center;width:26px;height:26px;text-decoration:none;font:700 13px "Space Grotesk",sans-serif;color:#0a0a0a}
+.chap a span{position:absolute;right:38px;opacity:0;transform:translateX(8px);transition:.25s;background:#fff;border:2.5px solid #0a0a0a;padding:2px 10px;border-radius:999px;white-space:nowrap;pointer-events:none}
+.chap a i{width:10px;height:10px;border-radius:50%;border:2.5px solid #0a0a0a;transition:.25s}
+.chap a:hover span,.chap a:focus-visible span{opacity:1;transform:none}
+.chap a.on span{background:var(--yel)}
+.chap a.on i{background:var(--cob);transform:scale(1.5)}
+@media(min-width:1180px){.chap{display:flex}}
+/* social */
+.soc{display:flex;gap:10px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.soc a{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#fff;border:3px solid #0a0a0a;color:#0a0a0a;box-shadow:3px 3px 0 #0a0a0a;transition:transform .2s,box-shadow .2s,background .2s}
+.soc a:hover{transform:translate(-2px,-2px) rotate(-6deg);box-shadow:5px 5px 0 #0a0a0a;background:var(--yel)}
+.soc svg{width:21px;height:21px}
+/* hero */
+.hero{position:relative;min-height:100svh;padding:132px 0 0;overflow:hidden;display:flex;flex-direction:column}
+.glow{display:none}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.12) 1.5px,transparent 1.5px);background-size:72px 72px;pointer-events:none}
+.hero-t{position:relative;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;box-shadow:3px 3px 0 #0a0a0a;font-weight:700;font-size:15px;text-decoration:none;margin-bottom:24px;transform:rotate(-1.5deg)}
+.chip i{width:30px;height:21px;border-radius:6px;background:#ff0000;display:grid;place-items:center}
+.chip i::after{content:"";border-left:7px solid #fff;border-block:4.5px solid transparent;margin-left:1px}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:#16c784;border:2px solid #0a0a0a;animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(22,199,132,.7)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero-t>div:has(h1){grid-column:1/-1}
+.hero-side{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;margin-top:10px}
+.hero-side p{margin:0!important}
+.hero h1{font-size:clamp(40px,7.4vw,112px);line-height:.92;perspective:800px;color:#fff;-webkit-text-stroke:0}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.05em}
+.ch{display:inline-block;transform-origin:50% 100%}
+.w.gw .ch{color:var(--yel);text-shadow:4px 4px 0 #0a0a0a}
+.hero-side p{color:#e3e8ff;font-size:19px;margin:0 0 26px;max-width:44ch}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.hstats{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px}
+.hstats>div{background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:16px;padding:12px 18px;box-shadow:5px 5px 0 #0a0a0a}
+.hstats>div:nth-child(1){transform:rotate(-3deg)}
+.hstats>div:nth-child(2){transform:rotate(2deg);background:var(--yel)}
+.hstats>div:nth-child(3){transform:rotate(-1deg)}
+.hstats b{display:inline-block;font:400 clamp(32px,3.6vw,46px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums}
+.hstats span{display:block;font-size:14px;font-weight:700}
+.hero .soc{margin-top:30px;justify-content:flex-end}
+.wall{margin-top:auto;padding:64px 0 80px;transform:rotate(-4deg) scale(1.1);display:grid;gap:18px}
+.row{display:flex;gap:18px;width:max-content;will-change:transform}
+.row img{width:clamp(210px,22vw,320px);aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:3px solid #0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
+.hero::after{display:none}
+.pop{animation:npop .5s cubic-bezier(.2,.8,.2,1)}@keyframes npop{40%{transform:scale(1.15)}}
+/* kinetic band */
+.kband{background:#0a0a0a;color:#fff;padding:16px 0;overflow:hidden;transform:rotate(-1.6deg) scale(1.04);position:relative;z-index:2;border-block:3px solid #0a0a0a}
+.kband.alt{background:var(--yel);color:#0a0a0a;transform:rotate(1.6deg) scale(1.04);margin-top:-46px;z-index:1}
+.ktrack{display:flex;width:max-content;font:400 clamp(22px,2.8vw,36px)/1 "Archivo Black",sans-serif;text-transform:uppercase;white-space:nowrap;will-change:transform}
+.ktrack span{padding:0 22px;display:flex;align-items:center;gap:44px}
+.ktrack span::after{content:"";width:.5em;height:.5em;background:var(--cob);border:2px solid currentColor;transform:rotate(45deg);flex:none}
+/* headings */
+.hd{overflow:hidden;padding-bottom:.08em}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap}
+/* cards (shared) */
+.card,.rev,.crev,.fact,.tl li,.mods li,.faq details,.mcard,.svc{background:var(--card);color:var(--cink);border:3px solid #0a0a0a;box-shadow:7px 7px 0 var(--sh)}
+.card .sub,.card .price-l>span,.rev .who small,.tl span:not(.d),.mods span,.fact span,.faq .ans,.mlist span,.svc p span{color:var(--cmute)}
+/* courses overview */
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:56px;align-items:stretch}
+.card{position:relative;border-radius:20px;padding:30px 26px;display:flex;flex-direction:column;gap:14px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.card:hover{transform:translate(-4px,-4px) rotate(-.6deg);box-shadow:11px 11px 0 var(--sh)}
+.card.pop{background:var(--cob);color:#fff;transform:translateY(-14px) rotate(-1deg)}
+.card.pop:hover{transform:translate(-4px,-18px) rotate(-1.6deg)}
+.card.pop .sub,.card.pop .price-l>span{color:#e3e8ff}
+.card.pop .ul li::before{background-color:var(--yel)}
+.badge{position:absolute;top:-17px;left:22px;background:var(--yel);color:#0a0a0a;border:3px solid #0a0a0a;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;transform:rotate(-3deg);box-shadow:3px 3px 0 #0a0a0a}
+.ico{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--yel);color:#0a0a0a;border:3px solid #0a0a0a}
+.ico svg{width:28px;height:28px}
+.card h3{font-size:26px}
+.card .sub{margin:0;font-size:16px}
+.price-l{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.price-l>span{white-space:nowrap}
+.card.pop .gt,.card.pop .price-l b{color:var(--yel);text-shadow:3px 3px 0 #0a0a0a}
+.plans .price-l b{font-size:clamp(40px,3.4vw,52px)}
+.price-l b{font:400 clamp(44px,4.6vw,58px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums}
+.price-l>span{font-weight:700;font-size:15px}
+.ul{list-style:none;margin:2px 0 6px;padding:0;display:grid;gap:9px;font-size:16px}
+.ul li{position:relative;padding-left:30px}
+.ul li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:6px;border:2.5px solid #0a0a0a;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat}
+.card .btns{margin-top:auto;display:grid;gap:12px;padding-top:4px}
+.card .btn{width:100%;box-shadow:4px 4px 0 #0a0a0a}
+.card.pop .btn-p{background:var(--yel);color:#0a0a0a}
+.svc{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding:20px 26px;border-radius:18px;background:var(--yel)}
+.svc p{margin:0;font-weight:700;font-size:18px}
+.svc p span{display:block;font-weight:500;font-size:16px;color:#2a2a2a}
+/* details */
+.detail{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cprice{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:26px 0}
+.cprice b{font:400 clamp(60px,7.4vw,100px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums;text-shadow:5px 5px 0 #0a0a0a}
+.cprice>span{color:var(--mute);font-weight:700}
+.tl{list-style:none;margin:0;padding:0 0 0 30px;display:grid;gap:16px;position:relative}
+.tl::before{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:4px;background:rgba(255,255,255,.35)}
+.tl .fill{position:absolute;left:8px;top:12px;bottom:12px;width:4px;background:var(--yel);transform-origin:0 0}
+.tl li{position:relative;display:flex;gap:16px;align-items:flex-start;border-radius:16px;padding:18px 20px;transition:transform .25s}
+.tl li::before{content:"";position:absolute;left:-31px;top:20px;width:18px;height:18px;border-radius:50%;background:var(--yel);border:3px solid #0a0a0a}
+.tl li:hover{transform:translateX(8px) rotate(-.5deg)}
+.tl .d{flex:none;font:400 14px "Archivo Black",sans-serif;background:var(--cob);color:#fff;padding:5px 10px;border-radius:8px;white-space:nowrap;border:2.5px solid #0a0a0a}
+.tl b{display:block;font-size:18px}.tl span:not(.d){font-size:15px}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.rev{position:relative;display:flex;flex-direction:column;gap:14px;border-radius:20px;padding:26px 22px;transition:transform .25s,box-shadow .25s}
+.rev:nth-child(odd){transform:rotate(-.6deg)}.rev:nth-child(even){transform:rotate(.6deg)}
+.rev:hover{transform:translate(-4px,-4px) rotate(0);box-shadow:11px 11px 0 var(--sh)}
+.rev.mine{grid-column:span 2;background:var(--yel)}
+.stars{display:flex;gap:3px;color:#f5a400}
+.stars svg{stroke:#0a0a0a;stroke-width:1.5}
+.rev blockquote{margin:0;font-size:17px;line-height:1.5;flex:1;font-weight:500}
+.rstat{font-weight:700;font-size:14px;color:#0a0a0a;display:inline-flex;align-items:center;gap:8px;background:#c9f7df;border:2.5px solid #0a0a0a;border-radius:999px;padding:3px 12px;width:max-content;max-width:100%}
+.rstat::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g);flex:none}
+.rstat.big{font:400 30px "Archivo Black",sans-serif;text-transform:uppercase;background:#fff;padding:4px 16px}
+.who{display:flex;align-items:center;gap:12px;text-decoration:none;padding-top:14px;border-top:2.5px dashed #0a0a0a;min-height:44px}
+.who:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}
+.av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:400 19px "Archivo Black",sans-serif;color:#fff;flex:none;border:2.5px solid #0a0a0a}
+.who b{display:block;font-size:16px}
+.who small{display:flex;align-items:center;gap:5px;font-size:14px}
+.who small svg{color:#ff0000;width:15px;height:15px}
+.note{color:var(--mute);font-size:14px;margin:22px 0 0}
+/* ai */
+.ai-orb{display:none}
+.mods{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:m}
+.mods li{display:flex;gap:16px;align-items:center;border-radius:14px;padding:16px 18px;transition:transform .25s}
+.mods li:hover{transform:translateX(10px)}
+.mods li::before{counter-increment:m;content:counter(m,decimal-leading-zero);font:400 22px "Archivo Black",sans-serif;color:#0a0a0a;background:var(--yel);border:2.5px solid #0a0a0a;border-radius:10px;flex:none;width:52px;height:44px;display:grid;place-items:center}
+.mods b{display:block;font-size:17px}.mods span{font-size:15px}
+/* mentorship */
+.mcard{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);border-radius:26px;overflow:hidden}
+.m-left{padding:clamp(28px,4vw,56px)}
+.m-left .lead{color:var(--cmute)}
+.m-right{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:clamp(28px,4vw,56px);background:var(--cob);color:#fff;border-left:3px solid #0a0a0a;overflow:hidden}
+.m-right::before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:3px dashed rgba(255,255,255,.35);animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.proof{display:flex;gap:16px;position:relative}
+.proof>div{background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:14px;padding:8px 14px;box-shadow:4px 4px 0 #0a0a0a}
+.proof>div:first-child{transform:rotate(-3deg)}.proof>div:last-child{transform:rotate(3deg);background:var(--yel)}
+.proof b{font:400 clamp(30px,3.6vw,42px)/1 "Archivo Black",sans-serif;display:block;font-variant-numeric:tabular-nums}
+.proof span{font-weight:700;font-size:13px}
+.pnote{margin:6px 0 8px;font-size:15px;font-weight:700;position:relative;color:#e3e8ff}
+.mprice{display:flex;align-items:flex-start;margin-top:8px;position:relative}
+.mprice span{font:400 38px/1.25 "Archivo Black",sans-serif}
+.mprice b{font:400 clamp(84px,9vw,120px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums;color:var(--yel);text-shadow:5px 5px 0 #0a0a0a}
+.m-right .btn{background:#fff;color:#0a0a0a;position:relative}.m-right .btn:hover{background:var(--yel)}
+.mlist{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.mlist li{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px}
+.mlist li::before{content:"";grid-row:span 2;width:30px;height:30px;border-radius:8px;border:2.5px solid #0a0a0a;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/15px no-repeat}
+.mlist b{font-size:18px}.mlist span{font-size:15px}
+/* results */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:48px}
+.fact{border-radius:20px;padding:26px 22px}
+.fact:nth-child(odd){transform:rotate(-1.2deg)}.fact:nth-child(even){transform:rotate(1.2deg)}
+.fact.hi{background:var(--yel)}
+.fact b{font:400 clamp(44px,5vw,66px)/1 "Archivo Black",sans-serif;display:block;font-variant-numeric:tabular-nums;color:#0a0a0a}
+.fact.hi b.gt{color:#0a0a0a}
+.fact span{font-size:15px;display:block;margin-top:10px;font-weight:600}
+/* tiles */
+.stack{margin-top:52px;display:grid}
+.sc{position:sticky;top:calc(104px + var(--k) * 16px);padding-bottom:48px;transform-origin:50% 0}
+.tile{position:relative;display:block;width:100%;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#000;border:3px solid #0a0a0a;padding:0;text-align:left;color:#fff;font:inherit;box-shadow:6px 6px 0 var(--sh);transition:transform .2s ease-out,box-shadow .25s}
+.tile img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile:hover{box-shadow:10px 10px 0 var(--sh)}
+.tile .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.22),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tile:hover .glare{opacity:1}
+.tile .cap{position:absolute;inset:auto 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));font-weight:700;font-size:15px;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.tile:hover .cap,.tile:focus-visible .cap{transform:none}
+.tag{display:inline-block;background:var(--yel);color:#0a0a0a;border:2px solid #0a0a0a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;margin-bottom:6px}
+.sc .tile{max-width:1060px;margin:0 auto;border-radius:22px;border-width:4px;box-shadow:10px 10px 0 #0a0a0a}
+.sc .tile .cap{transform:none;font-size:18px;padding:60px 26px 22px}
+.sc .tile .cap b{font:400 clamp(22px,3vw,40px)/1.05 "Archivo Black",sans-serif;display:block;text-transform:uppercase}
+/* reel */
+.reel{position:relative;overflow:hidden;border-top:3px solid #0a0a0a}
+.nogsap .reel{overflow-x:auto}
+.reel{scroll-padding-inline:max(5vw,16px)}
+.reel-in{display:flex;align-items:center;gap:32px;padding:clamp(72px,10vw,120px) max(5vw,16px);width:max-content}
+.reel-intro{width:min(440px,80vw);flex:none}
+.reel-intro h2{color:#fff}
+.reel .tile{width:min(640px,78vw);flex:none;border-radius:18px}
+.reel .tile:nth-child(odd){transform:rotate(-1.5deg)}.reel .tile:nth-child(even){transform:rotate(1.5deg)}
+/* before/after */
+#basec h2{font-size:clamp(34px,4.6vw,58px)}
+.ba{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#fff;border:4px solid #0a0a0a;box-shadow:10px 10px 0 #0a0a0a;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:4px;background:#0a0a0a;transform:translateX(-50%)}
+.ba .bar::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;border:3px solid #0a0a0a;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7 4 12l4 5M16 7l4 5-4 5'/%3E%3C/svg%3E") center/24px no-repeat}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .lb{position:absolute;top:14px;padding:3px 12px;border-radius:999px;font-size:14px;font-weight:700;background:#fff;color:#0a0a0a;border:2.5px solid #0a0a0a}
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.checks li{padding-left:36px;position:relative;font-weight:500}
+.checks li::before{content:"";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:7px;border:2.5px solid #0a0a0a;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/13px no-repeat}
+/* gallery */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:32px 0}
+.filters button{min-height:46px;padding:0 18px;border-radius:999px;border:3px solid #0a0a0a;background:#fff;color:#0a0a0a;font:700 15px "Space Grotesk",sans-serif;cursor:pointer;transition:.2s;box-shadow:3px 3px 0 #0a0a0a;touch-action:manipulation}
+.filters button:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #0a0a0a}
+.filters button[aria-pressed=true]{background:var(--cob);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.gc.hide{display:none}
+.gc h3{font:700 17px/1.35 "Space Grotesk",sans-serif;margin:16px 2px 2px;text-transform:none}
+.gc small{color:var(--mute);font-size:14px;margin-left:2px;font-weight:600}
+/* client reviews */
+.creviews{margin-top:48px}
+.cgrid3{margin-top:26px}
+.crev{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border-radius:24px;overflow:hidden;transform:rotate(-.4deg)}
+.crev .shot{position:relative;min-height:240px;background:#0a0a0a;border-right:3px solid #0a0a0a}
+.crev .shot .tag{position:absolute;left:14px;top:14px;z-index:2}
+.crev .mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px}
+.crev .mosaic img{border-radius:8px;aspect-ratio:16/9;width:100%;height:100%;object-fit:cover;border:2px solid #0a0a0a}
+.crev .body{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:16px}
+.qmark{width:50px;height:50px;color:var(--cob)}
+.crev blockquote{margin:0;font:700 clamp(20px,2.2vw,28px)/1.3 "Space Grotesk",sans-serif;flex:1}
+.valid{display:inline-flex;align-items:center;gap:6px;width:max-content;font:700 14px "Space Grotesk",sans-serif;background:var(--yel);color:#0a0a0a;border:2.5px solid #0a0a0a;border-radius:999px;padding:3px 12px;box-shadow:2px 2px 0 #0a0a0a;transform:rotate(-1.5deg)}
+.vline{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:-10px 0 26px;color:var(--mute);font-weight:600}
+.lvl{position:absolute;top:22px;right:22px;font:700 13px "Space Grotesk",sans-serif;background:#0a0a0a;color:#fff;border-radius:999px;padding:3px 12px;transform:rotate(3deg)}
+.fine{font-size:14px;color:var(--mute);max-width:56ch;margin:-12px 0 26px;opacity:.95}
+.bundle{position:relative;margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:20px 36px;padding:30px 32px;border-radius:22px;background:#0a0a0a;color:#fff;border:3px solid #0a0a0a;box-shadow:8px 8px 0 var(--cob);transform:rotate(-.5deg)}
+.bundle h3{font-size:clamp(24px,2.6vw,32px);text-transform:uppercase}
+.bundle .b-main p{margin:8px 0 12px;color:#d6d9e3;font-size:17px}
+.bundle .b-main p b{color:var(--yel)}
+.b-price{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.b-price s{color:#9aa0b0;font-weight:700;font-size:18px}
+.b-price b{font:400 clamp(48px,5vw,64px)/1 "Archivo Black",sans-serif;color:var(--yel);font-variant-numeric:tabular-nums}
+.bundle .btn-p{background:var(--yel);color:#0a0a0a;box-shadow:5px 5px 0 var(--cob)}
+.bundle .btn-p:hover{background:#fff}
+@media(max-width:900px){.bundle{grid-template-columns:minmax(0,1fr)}}
+.urgent{--sbg:#0a0a0a;--ink:#fff;--mute:#c9cdd8;--acc:var(--yel);--sh:var(--cob)}
+.kick.live{background:#ff2d2d;color:#fff}
+.kick.live i,.ldot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fff;animation:blink 1s steps(2) infinite}
+.ldot{background:#ff2d2d;margin-right:6px;vertical-align:middle}
+@keyframes blink{50%{opacity:.15}}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:22px;align-items:center;margin-top:40px}
+.cbox2{position:relative;border:3px solid #0a0a0a;border-radius:20px;padding:30px 26px 24px;background:#fff;color:#0a0a0a;box-shadow:7px 7px 0 var(--cob)}
+.cbox2.new{background:var(--yel);transform:rotate(1deg)}.cbox2.now{transform:rotate(-1deg)}
+.cbox2 .tagl{position:absolute;top:-15px;left:20px;background:#0a0a0a;color:#fff;font-weight:700;font-size:13px;padding:3px 12px;border-radius:999px}
+.cbox2.new .tagl{background:#ff2d2d}
+.cbox2 b{font:400 clamp(52px,6vw,84px)/1 "Archivo Black",sans-serif;display:block;font-variant-numeric:tabular-nums}
+.cbox2.now b{text-decoration:line-through;text-decoration-thickness:6px;text-decoration-color:#ff2d2d}
+.cbox2 .u{font-weight:700;font-size:17px}
+.cbox2 p{margin:8px 0 0;font-size:15px;color:#3b3f4f}
+.arrow{width:64px;height:64px;border-radius:50%;background:var(--yel);color:#0a0a0a;border:3px solid #0a0a0a;display:grid;place-items:center}
+.arrow svg{width:30px;height:30px}
+.cd{margin-top:40px}
+.cd-t{margin:0 0 14px;font-weight:700;color:var(--mute)}
+.cd-row{display:flex;gap:14px;flex-wrap:wrap}
+.cd-row>div{min-width:96px;text-align:center;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:16px;padding:12px 10px;box-shadow:5px 5px 0 var(--cob)}
+.cd-row b{display:block;font:400 clamp(34px,4.4vw,54px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums}
+.cd-row span{font-weight:700;font-size:13px}
+.ul li b{font-weight:700}
+@media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);margin:0 auto}.cd-row>div{min-width:0;flex:1}}
+.alert{display:flex;align-items:center;gap:12px;flex-wrap:wrap;width:fit-content;max-width:100%;margin-bottom:18px;padding:8px 10px;border-radius:14px;background:#ff2d2d;color:#fff;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
+.alert:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #0a0a0a}
+.alert .lv{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#ff2d2d;border-radius:8px;padding:2px 8px;font-weight:700}
+.alert .lv i{width:8px;height:8px;border-radius:50%;background:#ff2d2d;animation:blink 1s steps(2) infinite}
+.alert .at b{background:var(--yel);color:#0a0a0a;padding:0 4px;border-radius:4px}
+.alert .al{background:#0a0a0a;color:var(--yel);border-radius:8px;padding:2px 10px;white-space:nowrap}
+.alert .al:empty{display:none}
+.mailtxt{margin:22px 0 0;color:#e3e8ff;font-weight:600;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.linkbtn{background:none;border:0;color:var(--yel);font:700 15px "Space Grotesk",sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;padding:0 4px}
+.lead-m{position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:16px;background:rgba(10,10,10,.7);backdrop-filter:blur(4px);opacity:0;transition:opacity .25s}
+.lead-m[hidden]{display:none}
+.lead-m.open{opacity:1}
+.lead-card{position:relative;width:min(620px,100%);max-height:calc(100svh - 32px);overflow:auto;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:22px;box-shadow:10px 10px 0 var(--cob);padding:30px clamp(20px,4vw,36px);transform:translateY(30px) scale(.96) rotate(-1deg);transition:transform .45s cubic-bezier(.2,.9,.25,1.2)}
+.lead-m.open .lead-card{transform:none}
+.lead-card h3{font-size:clamp(26px,3.4vw,36px);text-transform:uppercase}
+.lead-sub{color:#3b3f4f;margin:8px 0 20px}
+.lead-x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:12px;border:3px solid #0a0a0a;background:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 #0a0a0a}
+.lead-x:hover{background:var(--yel)}
+#leadForm{display:grid;gap:14px}
+.f{display:grid;gap:6px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f label{font-weight:700;font-size:15px}
+.opt{font-weight:500;color:#5a5f70}
+.f input,.f select,.f textarea{width:100%;min-height:50px;font:500 16px "Space Grotesk",sans-serif;color:#0a0a0a;background:#fff;border:3px solid #0a0a0a;border-radius:12px;padding:10px 14px;box-shadow:3px 3px 0 #0a0a0a;transition:box-shadow .15s,transform .15s}
+.f textarea{resize:vertical;min-height:90px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;box-shadow:5px 5px 0 var(--cob);transform:translate(-2px,-2px)}
+.f input[aria-invalid=true]{border-color:#d11;box-shadow:3px 3px 0 #d11}
+.err{color:#c40000;font-weight:700;font-size:14px;min-height:0}
+.err:empty{display:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}
+.consent input{width:24px;height:24px;flex:none;margin-top:1px;accent-color:var(--cob)}
+.send{width:100%;margin-top:4px}
+.send.busy{opacity:.7;pointer-events:none}
+.ferr{color:#c40000;font-weight:700;margin:0}
+.ferr:empty{display:none}
+.hp{position:absolute;left:-9999px}
+#leadDone{text-align:center;padding:20px 0 6px}
+.done-ic{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--yel);border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;display:grid;place-items:center}
+.done-ic svg{width:44px;height:44px}
+@media(max-width:560px){.f2{grid-template-columns:1fr}}
+/* outline text */
+.otext{padding:clamp(40px,6vw,80px) 0;overflow:hidden;background:#fff;border-top:3px solid #0a0a0a}
+.otext div{font:400 clamp(60px,11vw,170px)/1 "Archivo Black",sans-serif;white-space:nowrap;color:transparent;-webkit-text-stroke:2.5px #0a0a0a;will-change:transform}
+.otext div.fill{color:var(--cob);-webkit-text-stroke:2.5px #0a0a0a;margin-top:6px}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:52px}
+.plans .card{padding:24px}
+.plans .card.pop{transform:translateY(-10px) rotate(1deg)}
+.pv{display:flex;gap:10px;align-items:end;height:140px;margin-bottom:4px}
+.phone{height:140px;aspect-ratio:9/16;border-radius:14px;border:3px solid #0a0a0a;overflow:hidden;position:relative;background:#000}
+.phone img{width:100%;height:100%;object-fit:cover}
+.pv .wide{height:90px;aspect-ratio:16/9;border-radius:10px;object-fit:cover;border:3px solid #0a0a0a}
+.fmt{color:var(--cob);font-weight:700;font-size:14px}
+.card.pop .fmt{color:var(--yel)}
+.save{display:inline-block;background:var(--yel);color:#0a0a0a;border:2.5px solid #0a0a0a;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;width:max-content}
+/* faq */
+.faq{display:grid;gap:16px;margin-top:44px;max-width:900px}
+.faq details{border-radius:16px;box-shadow:5px 5px 0 #0a0a0a;transition:box-shadow .2s}
+.faq details[open]{box-shadow:8px 8px 0 var(--cob)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 22px;min-height:44px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:700 18px "Space Grotesk",sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:30px;height:30px;flex:none;border:2.5px solid #0a0a0a;border-radius:8px;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 22px 20px;margin:0}
+/* contact */
+.contact{overflow:hidden}
+.contact h2{font-size:clamp(44px,8vw,116px);line-height:.95;color:#fff}
+.cbox{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:30px}
+.mailbig{font:700 clamp(20px,3.2vw,38px) "Space Grotesk",sans-serif;text-decoration:none;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:14px;padding:8px 18px;box-shadow:6px 6px 0 #0a0a0a;word-break:break-all;transition:transform .2s,box-shadow .2s,background .2s}
+.mailbig:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #0a0a0a;background:var(--yel)}
+.slist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px}
+.slist a{display:flex;align-items:center;gap:12px;padding:16px;border-radius:16px;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;min-height:60px}
+.slist a:nth-child(odd){transform:rotate(-1.5deg)}.slist a:nth-child(even){transform:rotate(1.5deg)}
+.slist a:hover{transform:translate(-3px,-3px) rotate(0);box-shadow:8px 8px 0 #0a0a0a;background:var(--yel)}
+.slist svg{width:24px;height:24px;flex:none}
+.slist small{display:block;font-weight:500;font-size:13px;color:#3b3f4f;overflow-wrap:anywhere}
+footer{background:#0a0a0a;color:#e3e3e3;padding:30px max(5vw,16px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:15px;border-top:3px solid #0a0a0a}
+footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
+/* mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-radius:16px;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.mbar.show{transform:none}
+.mbar b{font-size:15px}.mbar b span{background:var(--yel);padding:0 4px;border-radius:4px}
+.mbar .btn{min-height:44px;padding:0 16px;font-size:15px;box-shadow:3px 3px 0 #0a0a0a}
+/* lightbox */
+.lbx{position:fixed;inset:0;z-index:120;background:rgba(10,10,10,.96);display:none;align-items:center;justify-content:center;padding:64px 16px}
+.lbx.open{display:flex}
+.lbx figure{margin:0;max-width:1200px;width:100%}
+.lbx img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:contain;border:3px solid #fff}
+.lbx figcaption{color:#fff;margin-top:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lbx figcaption span{color:#c9cdd8}
+.lbx button{position:absolute;width:52px;height:52px;border-radius:14px;border:3px solid #0a0a0a;background:#fff;color:#0a0a0a;cursor:pointer;display:grid;place-items:center;box-shadow:4px 4px 0 var(--cob);transition:.2s}
+.lbx button:hover{background:var(--yel)}
+.lbx .x{top:14px;right:14px}.lbx .pvb{left:14px;top:50%}.lbx .nx{right:14px;top:50%}
+
+@media(max-width:1100px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid3 .rev:last-child{grid-column:span 2}.plans{grid-template-columns:repeat(2,minmax(0,1fr))}.slist{grid-template-columns:repeat(3,minmax(0,1fr))}.links a.u{padding:0 8px}}
+@media(max-width:960px){.hero-side{grid-template-columns:minmax(0,1fr)}.hero-t,.detail,.mcard{grid-template-columns:minmax(0,1fr)}.hero .soc{justify-content:flex-start}.m-right{border-left:0;border-top:3px solid #0a0a0a}.cgrid{grid-template-columns:minmax(0,1fr);max-width:560px}.card.pop{transform:rotate(-.6deg)}.card.pop:hover{transform:translate(-4px,-4px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links a.u{display:none}}
+@media(max-width:760px){.reel{overflow-x:auto;scroll-snap-type:x mandatory}.reel .tile,.reel-intro{scroll-snap-align:start}.lbx .pvb,.lbx .nx{top:auto;bottom:14px}.tile .cap{transform:none}.mbar{display:flex}footer{padding-bottom:100px}.crev{grid-template-columns:minmax(0,1fr)}.crev .shot{border-right:0;border-bottom:3px solid #0a0a0a;min-height:0}}
+@media(max-width:560px){.ncta .l{display:none}.ncta .s{display:inline}.logo{font-size:16px}.logo i{width:34px;height:24px}nav{padding-left:10px}.links .btn{padding:0 14px}.mtog{width:44px;height:44px}.grid,.plans,.revs{grid-template-columns:minmax(0,1fr)}.rev.mine,.cgrid3 .rev:last-child{grid-column:auto}.slist{grid-template-columns:minmax(0,1fr)}.fact{padding:18px 14px}.tl li{flex-direction:column;gap:8px}.hstats>div{padding:10px 14px}.plans .card.pop{transform:rotate(.6deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#loader{display:none}.hl{background-size:100% 100%;color:#0a0a0a}}
+</style>
+</head>
+<body class="lock">
+
+<a class="skip" href="#courses">Skip to courses</a>
+<div class="grain" aria-hidden="true"></div>
+<div id="loader" aria-hidden="true"><div class="in"><div class="pl"></div><b>VenkateshSakaray</b><span id="ldn">0%</span></div></div>
+<div id="prog"></div>
+<div id="cur"></div>
+
+<nav id="nav">
+  <a class="logo" href="#top" aria-label="VenkateshSakaray — YouTube creator, back to top"><i aria-hidden="true"></i><span>VenkateshSakaray</span></a>
+  <div class="links">
+    <a class="u" href="#courses"><span>Courses</span></a><a class="u" href="#results"><span>Results</span></a><a class="u" href="#work"><span>Thumbnails</span></a><a class="u" href="#contact"><span>Contact</span></a>
+    <button class="mtog" id="mtog" type="button" aria-pressed="false" aria-label="Pause animations"><svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg></button>
+    <a class="btn btn-p mag ncta" href="#courses"><span class="l">Join a course</span><span class="s">Courses</span></a>
+  </div>
+</nav>
+
+<ul class="chap" id="chap" aria-label="Page sections">
+  <li><a href="#rules"><span>Rule change: Feb 1</span><i></i></a></li>
+  <li><a href="#courses"><span>Courses</span><i></i></a></li>
+  <li><a href="#monetize"><span>30-day monetization plan</span><i></i></a></li>
+  <li><a href="#reviews"><span>Reviews</span><i></i></a></li>
+  <li><a href="#ai"><span>Pro AI course</span><i></i></a></li>
+  <li><a href="#mentor"><span>Mentorship</span><i></i></a></li>
+  <li><a href="#results"><span>Results</span><i></i></a></li>
+  <li><a href="#work"><span>Thumbnails</span><i></i></a></li>
+  <li><a href="#clients"><span>Client reviews</span><i></i></a></li>
+  <li><a href="#pricing"><span>Pricing</span><i></i></a></li>
+  <li><a href="#faq"><span>FAQ</span><i></i></a></li>
+  <li><a href="#contact"><span>Contact</span><i></i></a></li>
+</ul>
+
+<header class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="gridbg"></div>
+  <div class="hero-t">
+    <div>
+      <a class="alert h-in" href="#rules"><span class="lv"><i></i>LIVE</span><span class="at">New YouTube rules from Feb 1, 2027: <b>8,000 watch hours</b> needed. Enroll before it's late</span><span class="al" id="alDays"></span></a>
+      <a class="chip h-in" data-l="yt" target="_blank" rel="noopener"><i></i>@VenkateshSakaray on YouTube<span class="dot"></span></a>
+      <h1 id="h1" aria-label="Grow your channel. Get monetized.">Grow your channel. Get monetized.</h1>
+    </div>
+    <div class="hero-side">
+      <p class="h-in">I'm Venkatesh Sakaray. My thumbnails have generated <span class="hl">30M+ views</span> and <span class="hl">44K+ subscribers</span>. Now I teach creators to build, grow and monetize their YouTube channels.</p>
+      <div class="acts h-in"><a class="btn btn-p mag" href="#courses">Explore courses</a><a class="btn btn-o mag" href="#pricing">Order a thumbnail</a></div>
+    </div>
+  </div>
+  <div class="hero-t" style="align-items:center">
+    <div class="hstats h-in">
+      <div><b data-n="30" data-s="M+">30M+</b><span>views generated</span></div>
+      <div><b data-n="44" data-s="K+">44K+</b><span>subscribers gained</span></div>
+      <div><b data-n="3">3</b><span>courses & mentorship</span></div>
+    </div>
+    <ul class="soc h-in" data-soc></ul>
+  </div>
+  <div class="wall" id="wall" aria-hidden="true"></div>
+</header>
+
+<div class="kband" aria-hidden="true"><div class="ktrack" id="k1"></div></div>
+<div class="kband alt" aria-hidden="true"><div class="ktrack" id="k2"></div></div>
+
+<!-- ===== RULE CHANGE / URGENCY ===== -->
+<section class="band urgent" id="rules">
+  <div class="wrap">
+    <span class="kick live"><i></i>Live · YouTube rule change</span>
+    <div class="hd"><h2 class="rh">Monetization gets <span class="gt">2× harder</span> from Feb 1, 2027</h2></div>
+    <p class="lead rv">YouTube is doubling the requirements for new channels to earn from ads. Start now and reach the current target before the new rules begin.</p>
+    <div class="cmp rv">
+      <div class="cbox2 now"><span class="tagl">Now</span><b>4,000</b><span class="u">watch hours in 12 months</span><p>or 10M Shorts views in 90 days · plus 1,000 subscribers</p></div>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="cbox2 new"><span class="tagl">From Feb 1, 2027</span><b>8,000</b><span class="u">watch hours in 365 days</span><p>or 20M Shorts views in 90 days · plus 1,000 subscribers</p></div>
+    </div>
+    <div class="cd rv" id="cd" aria-live="off">
+      <p class="cd-t">Time left before the new rules start</p>
+      <div class="cd-row"><div><b data-cd="d">--</b><span>days</span></div><div><b data-cd="h">--</b><span>hours</span></div><div><b data-cd="m">--</b><span>minutes</span></div><div><b data-cd="s">--</b><span>seconds</span></div></div>
+    </div>
+    <div class="acts rv" style="margin-top:34px"><a class="btn btn-p mag" href="#courses">Enroll before it's late</a><a class="btn btn-o mag" href="#lead" data-lead="30-day monetization plan (₹999)">Start the 30-day plan · ₹999</a></div>
+    <p class="note rv">Channels already in the YouTube Partner Program keep their status. Source: <a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/" target="_blank" rel="noopener">YouTube Official Blog</a>.</p>
+  </div>
+</section>
+
+<!-- ===== COURSES FIRST ===== -->
+<section class="band" id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kick">Courses & mentorship</span><div class="hd"><h2 class="rh">Start here. <span class="gt">Pick your path.</span></h2></div></div>
+      <p class="lead rv" style="max-width:42ch">Everything I learned growing channels to <span class="hl">30M+ views</span> — packed into simple, beginner-friendly programs.</p>
+    </div>
+    <div class="cgrid" id="cgrid">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+        <h3>1:1 Mentorship</h3><p class="sub">Personal help on your channel.</p>
+        <div class="price-l"><b>₹<span data-n="499">499</span></b><span>45-min 1:1 call</span></div>
+        <ul class="ul"><li>Create your channel with me</li><li>Review your channel</li><li>Personal guidance on what's next</li></ul>
+        <div class="btns"><a class="btn btn-o" href="#mentor">View details</a><a class="btn btn-p" href="#lead" data-lead="1:1 mentorship (₹499)">Book now</a></div>
+      </article>
+      <article class="card pop">
+        <span class="badge">Most popular</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></div>
+        <h3>30-day plan to monetize your channel</h3><p class="sub">The full beginner guide, step by step.</p>
+        <div class="price-l"><b>₹<span data-n="999">999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+        <ul class="ul"><li>Create your YouTube channel</li><li>Record, edit & upload videos</li><li>Thumbnail editing</li><li>Full monetization guide</li><li><b>1:1 doubt clearing</b></li></ul>
+        <div class="btns"><a class="btn btn-o" href="#monetize">View details</a><a class="btn btn-p" href="#lead" data-lead="30-day monetization plan (₹999)">Enroll now</a></div>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
+        <span class="lvl">Advanced</span><h3>Pro thumbnail course using AI</h3><p class="sub">Pro-level thumbnails — for your channel or to earn as a designer.</p>
+        <div class="price-l"><b>₹<span data-n="1999">1999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+        <ul class="ul"><li>Thumbnail psychology & CTR</li><li>AI scenes & backgrounds</li><li>Cutouts, text & colour grade</li><li>Earn by designing for clients</li><li><b>1:1 doubt clearing</b></li></ul>
+        <div class="btns"><a class="btn btn-o" href="#ai">View details</a><a class="btn btn-p" href="#lead" data-lead="Pro AI thumbnail course (₹1999)">Enroll now</a></div>
+      </article>
+    </div>
+    <div class="bundle rv" id="bundle">
+      <span class="badge">Best value</span>
+      <div class="b-main">
+        <h3>Course bundle: both courses</h3>
+        <p>30-day monetization plan <b>+</b> Pro AI thumbnail course <b>+</b> 1:1 doubt clearing</p>
+        <span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+      </div>
+      <div class="b-price"><s>₹2998</s><b>₹<span data-n="2499">2499</span></b><span class="save">Save ₹499</span></div>
+      <a class="btn btn-p mag" href="#lead" data-lead="Course bundle (₹2499)">Get the bundle</a>
+    </div>
+    <div class="svc rv"><p>Want thumbnails done for you?<span>Shorts ₹199 · 1 thumbnail ₹399 · 2 for ₹749 · 3 for ₹999</span></p><a class="btn btn-o mag" href="#pricing">See thumbnail pricing</a></div>
+  </div>
+</section>
+
+<!-- ===== COURSE DETAILS ===== -->
+<section class="band mon" id="monetize">
+  <div class="wrap detail">
+    <div>
+      <span class="kick">Course · Beginner friendly</span>
+      <div class="hd"><h2 class="rh">Your <span class="gt">30-day plan</span> to get monetized</h2></div>
+      <p class="lead rv">A step-by-step full guide for beginners — from creating your channel to recording, editing, uploading and designing thumbnails that get clicks.</p>
+      <div class="cprice rv"><b class="gt">₹<span data-n="999">999</span></b><span>only · one-time</span></div>
+      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>Full course access for 90 days from the day you join.</p>
+      <p class="fine rv">Monetization depends on meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days). From Feb 1, 2027 this doubles to 8,000 watch hours (or 20M Shorts views) — so the earlier you start, the better.</p>
+      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-lead="30-day monetization plan (₹999)">Enroll now</a><a class="btn btn-o mag" href="#reviews">See student results</a></div>
+    </div>
+    <ol class="tl" id="tl"><span class="fill" id="tlFill" aria-hidden="true"></span>
+      <li><span class="d">Day 1</span><div><b>Create your YouTube channel</b><span>Set up the channel, name, logo, banner and description the right way.</span></div></li>
+      <li><span class="d">Week 1</span><div><b>Record, edit & upload videos</b><span>Learn how to record, edit and upload videos that people watch.</span></div></li>
+      <li><span class="d">Week 2</span><div><b>Thumbnail editing</b><span>Design high-CTR thumbnails like the ones on this site.</span></div></li>
+      <li><span class="d">Anytime</span><div><b>1:1 doubt clearing</b><span>Stuck anywhere? Ask your doubts and I'll clear them one-on-one.</span></div></li>
+      <li><span class="d">Day 30</span><div><b>Full guide to monetization</b><span>The complete roadmap to reach monetization and your first payout.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="reviews">
+  <div class="wrap">
+    <span class="kick">Student results</span>
+    <div class="hd"><h2 class="rh">Monetized <span class="gt">channels</span></h2></div>
+    <p class="lead rv">Real channels, real results. Click any channel to see it on YouTube.</p>
+    <div class="revs" id="revs"></div>
+    <p class="note rv">Reviews shared by students. Results depend on each creator's effort and content.</p>
+  </div>
+</section>
+
+<section class="band ai" id="ai">
+  <div class="ai-orb" aria-hidden="true"></div>
+  <div class="wrap detail" style="position:relative">
+    <div>
+      <span class="kick">Course · Advanced</span>
+      <div class="hd"><h2 class="rh">Pro thumbnail course using <span class="gt">AI</span></h2></div>
+      <p class="lead rv">Learn the exact workflow behind thumbnails that generated <span class="hl">30M+ views</span> — from idea to a finished, high-CTR design, using AI tools to build scenes and edit faster.</p>
+      <div class="cprice rv"><b class="gt">₹<span data-n="1999">1999</span></b><span>only · one-time</span></div>
+      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>Full course access for 90 days from the day you join.</p>
+      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-lead="Pro AI thumbnail course (₹1999)">Enroll now</a><a class="btn btn-o mag" href="#work">See my thumbnails</a></div>
+    </div>
+    <ol class="mods" id="mods">
+      <li><div><b>Thumbnail psychology & CTR</b><span>What makes people click: faces, curiosity, contrast</span></div></li>
+      <li><div><b>AI scene & background creation</b><span>Generate locations, props and lighting with AI</span></div></li>
+      <li><div><b>Clean cutouts & face editing</b><span>Subject cutouts, expressions, skin and sharpening</span></div></li>
+      <li><div><b>Text that pops</b><span>Bold lettering, strokes, glow, English & Telugu titles</span></div></li>
+      <li><div><b>Colour grade & finishing</b><span>Rim light, depth and the final feed test</span></div></li>
+      <li><div><b>Earn as a thumbnail designer</b><span>Find clients, price your work and deliver like a pro</span></div></li>
+      <li><div><b>1:1 doubt clearing</b><span>Ask your doubts anytime and get them cleared one-on-one</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="mentor">
+  <div class="wrap mcard" id="mcard">
+    <div class="m-left">
+      <span class="kick">1:1 · Personal guidance</span>
+      <div class="hd"><h2 class="rh">One&#8209;on&#8209;one <span class="gt">mentorship</span></h2></div>
+      <p class="lead rv">Get my personal help on your channel. I'll help you create your channel, review it, and guide you on what to fix and what to post next.</p>
+      <ul class="mlist">
+        <li class="rv"><b>Create your channel</b><span>Set it up with you, step by step.</span></li>
+        <li class="rv"><b>Review your channel</b><span>Thumbnails, titles, videos and branding, checked one-on-one.</span></li>
+        <li class="rv"><b>Guide you</b><span>A clear plan for what to improve and post next.</span></li>
+      </ul>
+    </div>
+    <div class="m-right">
+      <div class="proof"><div><b data-n="30" data-s="M+">30M+</b><span>views</span></div><div><b data-n="44" data-s="K+">44K+</b><span>subscribers</span></div></div>
+      <p class="pnote">generated through my thumbnails</p>
+      <div class="mprice"><span>₹</span><b data-n="499">499</b></div>
+      <p class="pnote">45-minute one-on-one call</p>
+      <a class="btn mag" href="#lead" data-lead="1:1 mentorship (₹499)">Book now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESULTS ===== -->
+<section class="band" id="results">
+  <div class="wrap">
+    <span class="kick">Proof</span>
+    <div class="hd"><h2 class="rh">Numbers that <span class="gt">speak</span></h2></div>
+    <div class="facts">
+      <div class="fact hi"><b class="gt" data-n="30" data-s="M+">30M+</b><span>Views generated through my thumbnails</span></div>
+      <div class="fact hi"><b class="gt" data-n="44" data-s="K+">44K+</b><span>Subscribers gained through my thumbnails</span></div>
+      <div class="fact"><b data-n="33" id="tcount">33</b><span>Thumbnails in this portfolio</span></div>
+      <div class="fact"><b data-n="6">6</b><span>Niches: food, auto, travel, challenges, series, tips</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THUMBNAILS ===== -->
+<section class="band" id="featured">
+  <div class="wrap">
+    <span class="kick">Thumbnail portfolio</span>
+    <div class="hd"><h2 class="rh">Featured <span class="gt">hits</span></h2></div>
+    <p class="lead rv">Big emotion, one idea, three words or fewer.</p>
+    <div class="stack" id="stack"></div>
+  </div>
+</section>
+
+<section class="reel" id="reel">
+  <div class="reel-in" id="reelIn">
+    <div class="reel-intro">
+      <span class="kick">Series spotlight</span>
+      <h2>One Day One <span class="gt">Profession</span></h2>
+      <p class="lead">A series system: same title lockup, new world every episode. Scroll or swipe →</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="basec">
+  <div class="wrap detail">
+    <div>
+      <div class="hd"><h2 class="rh">From raw cutout to <span class="gt">click magnet</span></h2></div>
+      <p class="lead rv">Drag the slider. A plain cutout becomes a finished thumbnail with a story, depth, lighting and lettering that reads at phone size.</p>
+      <ul class="checks"><li class="rv">Expression and pose picked for curiosity</li><li class="rv">Scene built around one focal point</li><li class="rv">Colour grade and rim light that pop in the feed</li><li class="rv">Title text that adds to the video title</li></ul>
+    </div>
+    <div class="ba rv" id="ba">
+      <img src="img/raw-cutout.webp" alt="Raw cutout: subject with a shovel and a building model on white">
+      <img class="after" src="img/construction.webp" alt="Finished thumbnail: One Day One Profession construction episode">
+      <span class="lb" style="left:14px">Before</span><span class="lb" style="right:14px">After</span>
+      <div class="bar"></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="hd"><h2 class="rh">The <span class="gt">portfolio</span></h2></div>
+    <p class="lead rv">Filter by niche. Click any thumbnail to view it full size — arrow keys or swipe to browse.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter by niche"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band" id="clients">
+  <div class="wrap">
+    <span class="kick">Client work</span>
+    <div class="hd"><h2 class="rh">What creators say about <span class="gt">my thumbnails</span></h2></div>
+    <p class="lead rv">I design thumbnails for other YouTubers too. Here's what they say.</p>
+    <div class="creviews" id="creviews"></div>
+  </div>
+</section>
+
+<section class="otext" aria-hidden="true"><div id="ot1">HIGH CTR THUMBNAILS — HIGH CTR THUMBNAILS — HIGH CTR THUMBNAILS —</div><div id="ot2" class="fill">30M+ VIEWS · 44K+ SUBSCRIBERS · 30M+ VIEWS · 44K+ SUBSCRIBERS ·</div></section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <span class="kick">Done for you</span>
+    <div class="hd"><h2 class="rh">Thumbnail <span class="gt">pricing</span></h2></div>
+    <p class="lead rv">High-quality YouTube thumbnails and Shorts covers. Click "Order now", fill in a quick form, and I'll contact you on WhatsApp or email.</p>
+    <div class="plans" id="plans">
+      <article class="card">
+        <div class="pv"><div class="phone"><img src="img/24h-1-room-s.webp" alt="" style="object-position:68% 50%"></div><div class="phone"><img src="img/no-phone-24h-s.webp" alt="" style="object-position:35% 50%"></div></div>
+        <span class="fmt">9:16 · 1080×1920</span><h3>Shorts thumbnail</h3>
+        <div class="price-l"><b>₹<span data-n="199">199</span></b><span>per cover</span></div>
+        <ul class="ul"><li>Vertical, face-first layout</li><li>Bold 2–3 word hook</li><li>High-quality export</li></ul>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="Shorts thumbnail (₹199)">Order now</a></div>
+      </article>
+      <article class="card">
+        <div class="pv"><img class="wide" src="img/student-vs-employee-s.webp" alt=""></div>
+        <span class="fmt">16:9 · 1280×720 HD</span><h3>1 thumbnail</h3>
+        <div class="price-l"><b>₹<span data-n="399">399</span></b><span>one thumbnail</span></div>
+        <ul class="ul"><li>Fully custom, high quality</li><li>Cutout, scene, grade & lighting</li><li>Revisions included</li></ul>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="1 thumbnail (₹399)">Order now</a></div>
+      </article>
+      <article class="card">
+        <div class="pv"><img class="wide" src="img/jupiter-110-s.webp" alt="" style="height:68px"><img class="wide" src="img/meteor-350-s.webp" alt="" style="height:68px"></div>
+        <span class="fmt">16:9 · 2 thumbnails</span><h3>2 thumbnails</h3>
+        <div class="price-l"><b>₹<span data-n="749">749</span></b><span>two thumbnails</span></div><span class="save">Save ₹49</span>
+        <ul class="ul"><li>Two videos, or A/B test one</li><li>Consistent channel style</li><li>Revisions included</li></ul>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="2 thumbnails (₹749)">Order now</a></div>
+      </article>
+      <article class="card pop">
+        <span class="badge">Best value</span>
+        <div class="pv"><img class="wide" src="img/priest-s.webp" alt="" style="height:60px"><img class="wide" src="img/swiggy-s.webp" alt="" style="height:60px"></div>
+        <span class="fmt">16:9 · 3 thumbnails</span><h3>3 thumbnails</h3>
+        <div class="price-l"><b class="gt">₹<span data-n="999">999</span></b><span>three thumbnails</span></div>
+        <span class="save">Save ₹198 vs single</span>
+        <ul class="ul"><li>Three high-quality thumbnails</li><li>Perfect for a series or A/B test</li><li>Priority delivery</li></ul>
+        <div class="btns"><a class="btn btn-p" href="#lead" data-lead="3 thumbnails (₹999)">Order now</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="hd"><h2 class="rh">Questions, <span class="gt">answered</span></h2></div>
+    <div class="faq" id="faqList">
+      <details><summary>Which course should I start with?</summary><p class="ans">New to YouTube? Start with the 30-day monetization plan (₹999). Want pro-level thumbnails or to earn as a designer? Take the Pro AI thumbnail course (₹1999). Want both? The bundle is ₹2499 (save ₹499). Want personal feedback? Book a 45-minute 1:1 mentorship call (₹499).</p></details>
+      <details><summary>Will I definitely be monetized in 30 days?</summary><p class="ans">The course gives you a clear 30-day plan — I monetized my own channel in 30 days, and so did students like Noor Spectre and Ravi Sakaray. Your timeline depends on your effort, your content and meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days); from Feb 1, 2027, 8,000 watch hours (or 20M Shorts views).</p></details>
+      <details><summary>What is changing on Feb 1, 2027?</summary><p class="ans">YouTube is doubling the requirements for new channels to join the Partner Program: 8,000 watch hours in 365 days (now 4,000) or 20M Shorts views in 90 days (now 10M), plus 1,000 subscribers. Channels already monetized keep their status — that's why it pays to start now.</p></details>
+      <details><summary>Can I ask doubts during the course?</summary><p class="ans">Yes. Every course includes one-on-one doubt clearing — ask me your doubts and I'll clear them personally, so you never get stuck.</p></details>
+      <details><summary>How long can I access a course?</summary><p class="ans">Every course comes with 90 days validity — full access to all lessons for 90 days from the day you join.</p></details>
+      <details><summary>How do I join a course or book mentorship?</summary><p class="ans">Click "Enroll now" or "Book now", fill in the short form with your name, WhatsApp number and email, and press Send. I'll contact you with the joining details.</p></details>
+      <details><summary>How do I order a thumbnail?</summary><p class="ans">Pick a pack in Thumbnail pricing, click "Order now" and fill in the short form. I'll contact you on WhatsApp to collect your video title, photos and deadline.</p></details>
+      <details><summary>Can I ask for changes on thumbnails?</summary><p class="ans">Yes. Every thumbnail pack includes revisions so the final design matches your video.</p></details>
+      <details><summary>Do you make YouTube Shorts thumbnails?</summary><p class="ans">Yes — vertical 1080×1920 Shorts covers are ₹199 each.</p></details>
+      <details><summary>How do I pay?</summary><p class="ans">Payment details are shared by email after you place your order or enroll.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="hd"><h2 class="rh">Let's grow your channel together.</h2></div>
+    <p class="lead rv">Send me your details right here — I'll personally get back to you on WhatsApp or email.</p>
+    <div class="cbox rv">
+      <button class="btn btn-p mag" type="button" data-lead="Other question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>Send me your details</button>
+      <button class="btn btn-o mag" type="button" data-lead="Free channel audit">Get a free channel audit</button>
+    </div>
+    <p class="mailtxt rv">Email: <b>venkateshsakaray@gmail.com</b> <button class="linkbtn" id="copy" type="button">Copy email</button></p>
+    <div class="slist" id="slist"></div>
+  </div>
+</section>
+
+<footer><span>© <span id="yr"></span> Venkatesh Sakaray · Courses & Thumbnail Design</span><ul class="soc" data-soc></ul></footer>
+
+<div class="mbar" id="mbar"><b><i class="ldot"></i>Rules change <span>Feb 1</span></b><a class="btn btn-p" href="#courses">Enroll now</a></div>
+
+<div class="lead-m" id="leadM" role="dialog" aria-modal="true" aria-labelledby="leadTitle" hidden>
+  <div class="lead-card">
+    <button class="lead-x" type="button" aria-label="Close form"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <div id="leadBody">
+      <span class="kick">Takes 20 seconds</span>
+      <h3 id="leadTitle">Send me your details</h3>
+      <p class="lead-sub">I'll personally contact you on WhatsApp or email with the next steps.</p>
+      <form name="lead" id="leadForm" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="lead">
+        <p class="hp" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="f"><label for="fName">Your name *</label><input id="fName" name="name" autocomplete="name" required aria-describedby="eName"><small class="err" id="eName"></small></div>
+        <div class="f2">
+          <div class="f"><label for="fPhone">WhatsApp number *</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" required aria-describedby="ePhone"><small class="err" id="ePhone"></small></div>
+          <div class="f"><label for="fEmail">Email *</label><input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@gmail.com" required aria-describedby="eEmail"><small class="err" id="eEmail"></small></div>
+        </div>
+        <div class="f"><label for="fInt">I'm interested in *</label>
+          <select id="fInt" name="interest" required>
+            <option>30-day monetization plan (₹999)</option>
+            <option>Pro AI thumbnail course (₹1999)</option>
+            <option>Course bundle (₹2499)</option>
+            <option>1:1 mentorship (₹499)</option>
+            <option>Shorts thumbnail (₹199)</option>
+            <option>1 thumbnail (₹399)</option>
+            <option>2 thumbnails (₹749)</option>
+            <option>3 thumbnails (₹999)</option>
+            <option>Free channel audit</option>
+            <option>Other question</option>
+          </select></div>
+        <div class="f"><label for="fCh">YouTube channel link <span class="opt">(optional)</span></label><input id="fCh" name="channel" type="url" inputmode="url" placeholder="youtube.com/@yourchannel"></div>
+        <div class="f"><label for="fMsg">Anything you want to tell me <span class="opt">(optional)</span></label><textarea id="fMsg" name="message" rows="3" placeholder="Video title, deadline, your doubts…"></textarea></div>
+        <label class="consent"><input type="checkbox" id="fOk" name="consent" value="yes" required aria-describedby="eOk"><span>I agree to be contacted on WhatsApp/email about my enquiry.</span></label>
+        <small class="err" id="eOk"></small>
+        <button class="btn btn-p send" type="submit"><span>Send my details</span></button>
+        <p class="ferr" id="fErr" role="alert"></p>
+      </form>
+    </div>
+    <div id="leadDone" hidden>
+      <div class="done-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h3 id="doneTitle">Thank you!</h3>
+      <p class="lead-sub" id="doneTxt">Your details reached me. I'll contact you on WhatsApp or email soon.</p>
+      <button class="btn btn-p" type="button" id="doneClose">Back to the website</button>
+    </div>
+  </div>
+</div>
+
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Thumbnail viewer">
+  <button class="x" type="button" aria-label="Close viewer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="pvb" type="button" aria-label="Previous thumbnail"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button class="nx" type="button" aria-label="Next thumbnail"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  <figure><img id="lbImg" alt=""><figcaption><b id="lbT"></b><span id="lbC"></span></figcaption></figure>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches, FINE=matchMedia('(pointer:fine)').matches, G=window.gsap;
+
+// ---------- links ----------
+const EMAIL='venkateshsakaray@gmail.com';
+const gmail=(su,body)=>`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(su)}&body=${encodeURIComponent(body)}`;
+const ask=(what)=>`Hi Venkatesh,\n\nI want to join: ${what}\n\nName:\nPhone / WhatsApp:\nMy channel link (if I have one):\n\nThanks!`;
+const BRIEF='Hi Venkatesh,\n\nVideo title:\nChannel link:\nDeadline:\n\nI will attach my photos.\n\nThanks!';
+const MAIL={
+  monetize:gmail('Enroll: 30-Day Plan to Monetize Your Channel (₹999)',ask('30-day plan to monetize your YouTube channel (₹999, 90 days validity)')),
+  bundle:gmail('Enroll: Course Bundle — 30-Day Monetization Plan + Pro AI Thumbnail Course (₹2499)',ask('Course bundle: 30-day monetization plan + Pro AI thumbnail course (₹2499, 90 days validity)')),
+  ai:gmail('Enroll: Pro Thumbnail Course Using AI (₹1999)',ask('Pro thumbnail course using AI (₹1999, 90 days validity)')),
+  mentor:gmail('Book: 1:1 Mentorship — 45 min (₹499)',ask('1:1 mentorship, 45-minute call (₹499)')+'\nWhat I need help with:'),
+  general:gmail('Hello Venkatesh','Hi Venkatesh,\n\n')
+};
+
+const P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">';
+const SOC=[
+ ['yt','YouTube','@VenkateshSakaray','https://www.youtube.com/channel/UCsAoIv3kP5f6Yy63s4Tifwg',P+'<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg>'],
+ ['ig','Instagram','@venkatesh_sakaray','https://www.instagram.com/venkatesh_sakaray/','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>'],
+ ['fb','Facebook','VenkateshSakarayOffical','https://www.facebook.com/VenkateshSakarayOffical',P+'<path d="M14 8.5V6.8c0-.8.5-1.3 1.3-1.3H17V2.2h-2.6C11.6 2.2 10 4 10 6.6v1.9H7.5v3.4H10V22h4V11.9h2.7l.5-3.4z"/></svg>'],
+ ['kick','Kick','venkateshsakaray','https://kick.com/venkateshsakaray',P+'<path d="M3 3h6v6h2V7h2V5h2V3h6v6h-2v2h-2v2h2v2h2v6h-6v-2h-2v-2h-2v-2H9v6H3z"/></svg>'],
+ ['li','LinkedIn','Venkatesh Sakaray','https://www.linkedin.com/in/venkatesh-sakaray-7b19b8243/',P+'<path d="M4 9h4v12H4zM6 2.8a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM10 9h3.8v1.7c.6-1 1.9-2 3.9-2 4 0 4.3 2.6 4.3 5.9V21h-4v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V21H10z"/></svg>']
+];
+$$('[data-soc]').forEach(u=>u.innerHTML=SOC.map(s=>`<li><a href="${s[3]}" target="_blank" rel="noopener" aria-label="${s[1]}">${s[4]}</a></li>`).join(''));
+$('#slist').innerHTML=SOC.map(s=>`<a href="${s[3]}" target="_blank" rel="noopener">${s[4]}<span>${s[1]}<small>${esc(s[2])}</small></span></a>`).join('');
+$$('[data-l="yt"]').forEach(a=>a.href=SOC[0][3]);
+
+// ---------- reviews ----------
+const STAR='<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>';
+const YTI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg>';
+const REV=[
+ ['Noor Spectre','NoorSpectre','Good course. I monetized my channel in 30 days and made my first $250 payout.','Monetized in 30 days · First $250 payout','#7c3aed','#2f80ff'],
+ ['Its Vinay Verse','ItsVinayVerse','Next-level thumbnail editing. I monetized my channel in 30 days.','Monetized in 30 days','#0891b2','#2f80ff'],
+ ['Khalandar OP','KhalandarOP','Best for beginners who don\'t know anything and want to monetize their channel.','Beginner → monetized','#059669','#0891b2'],
+ ['Ravi Sakaray','Ravisakaray','I monetized my channel in 30 days with this course.','Monetized in 30 days','#db2777','#7c3aed']
+];
+const who=(n,url,h,c1,c2)=>`<a class="who" href="${url}" target="_blank" rel="noopener"><span class="av" style="background:linear-gradient(135deg,${c1},${c2})" aria-hidden="true">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${YTI} @${esc(h)}</small></span></a>`;
+$('#revs').innerHTML=`<article class="rev mine"><span class="badge">My channel</span><div class="rstat big">Monetized in 30 days</div><blockquote>I monetized my own channel in 30 days with this exact system — the same thumbnails, editing and upload process I teach in the course.</blockquote>${who('Venkatesh Sakaray',SOC[0][3],'VenkateshSakaray','#2f80ff','#22d3ee')}</article>`+
+ REV.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[3])}</div>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</article>`).join('');
+
+// ---------- client (thumbnail) reviews ----------
+const CREV=[
+ ['Its Vinay Verse','ItsVinayVerse','I personally like thumbnails like these very much.',['tata-punch','paneer-pulao','borra-caves','hsr-majestic'],'#0891b2','#2f80ff'],
+ ['Nihar Sakaray','NiharSakaray','He created gaming thumbnails for my channel — they are super.',0,'#ea580c','#db2777','Gaming thumbnails'],
+ ['Khalandar OP','KhalandarOP','Great thumbnails.',0,'#059669','#0891b2','Thumbnails'],
+ ['Ravi Sakaray','Ravisakaray','Super CTR thumbnails — loved it.',0,'#db2777','#7c3aed','High-CTR thumbnails']
+];
+const QM='<svg class="qmark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 6C6.5 7.4 4.5 10 4.5 13.6V18h5.6v-5.4H7.4c.1-2 1.3-3.6 3.3-4.6zm9 0c-3.1 1.4-5.1 4-5.1 7.6V18h5.6v-5.4h-2.7c.1-2 1.3-3.6 3.3-4.6z"/></svg>';
+const [cf,...crest]=CREV;
+$('#creviews').innerHTML=[cf].map(r=>`<article class="crev"><div class="shot mosaic">${r[3].map(k=>`<img src="img/${k}-s.webp" alt="" loading="lazy" decoding="async">`).join('')}<span class="tag">From my portfolio</span></div><div class="body">${QM}<div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</div></article>`).join('')+
+ `<div class="revs cgrid3">${crest.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[6])}</div>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</article>`).join('')}</div>`;
+
+// ---------- thumbnails ----------
+const W=[
+ ['student-vs-employee','Student vs Employee — BTM Layout','Challenges',1],['no-phone-24h','No Phone for 24 Hours','Challenges',1],['ai-interviews','AI Got Me Interviews?','Creator tips',1],['24h-1-room','24 Hours, 1 Room','Challenges',1],
+ ['rameshwaram-top4','I Tried the Top 4 Food Items','Food'],['rameshwaram-90k','The 90,000 sq. ft. Temple Cafe','Food'],['paneer-pulao','Paneer Pulao Recipe','Food'],['biryani-4am','4 AM Biryani Hunt','Food'],['street-food','Street Food Walk','Food'],
+ ['jupiter-110','TVS Jupiter 110 — Worth It?','Auto'],['meteor-350','Royal Enfield Meteor 350 Review','Auto'],['pulsar-150','Pulsar 150 Base Model Review','Auto'],['tata-punch','Tata Punch — Petrol AMT','Auto'],['glanza','Toyota Glanza Full Review','Auto'],['x47','Ultraviolette X47 — Future Is Here','Auto'],
+ ['araku-hyderabad','Araku to Vanjangi to Hyderabad','Travel & vlogs'],['borra-caves','Borra Caves, Visakhapatnam','Travel & vlogs'],['day2-vizag','Day 2 in Vizag','Travel & vlogs'],['hsr-majestic','HSR to Majestic — Bus or Metro?','Travel & vlogs'],['hsr-vlog','HSR Layout Morning Vlog','Travel & vlogs'],['adoni-temple','Adoni Famous Temple','Travel & vlogs'],['dhoolpet-ganesh','Dhoolpet Ganesh Idols','Travel & vlogs'],['ganesh-nimajjanam','Adoni Ganesh Nimajjanam 2026','Travel & vlogs'],['nexus-subscriber','I Met a Subscriber at Nexus Mall','Travel & vlogs'],
+ ['priest','A Day as the Priest — Ep. 4','Series'],['construction','A Day as a Construction Worker','Series'],['swiggy','A Day as a Swiggy Instamart Rider','Series'],['car-driver','A Day as a Car Driver — Ep. 2','Series'],
+ ['premiere-pro','Learn Premiere Pro in 10 Mins','Creator tips'],['adsense','Finally I Got My AdSense','Creator tips',1],['zero-views','Why 0 Views?','Creator tips'],['treasure','Treasure in an Abandoned House','Challenges',1],['army-tribute','Tribute to the Indian Army','Travel & vlogs']
+];
+const src=(k,s)=>`img/${k}${s?'-s':''}.webp`;
+$('#tcount').dataset.n=W.length;$('#yr').textContent=new Date().getFullYear();
+const sh=[...W].sort(()=>Math.random()-.5);
+$('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img src="${src(w[0],1)}" alt="" decoding="async">`).join('');return `<div class="row">${imgs}${imgs}</div>`}).join('');
+const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','Bundle ₹2499','1:1 mentorship ₹499','Pro AI thumbnail course','High-CTR thumbnails'];
+const kt=kw.map(w=>`<span>${w}</span>`).join('');$('#k1').innerHTML=kt+kt;$('#k2').innerHTML=kt+kt;
+const tile=(i,big)=>`<button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0],!big)}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><br>${esc(W[i][1])}</span></button>`;
+$('#stack').innerHTML=W.map((w,i)=>w[3]?i:-1).filter(i=>i>=0).map((i,n)=>`<div class="sc" style="--k:${n}"><button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0])}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><b>${esc(W[i][1])}</b></span></button></div>`).join('');
+$('#reelIn').insertAdjacentHTML('beforeend',W.map((w,i)=>w[2]==='Series'?tile(i,1):'').join(''));
+const cats=['All',...new Set(W.map(w=>w[2]))];
+$('#filters').innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('#grid').innerHTML=W.map((w,i)=>`<div class="gc" data-c="${esc(w[2])}">${tile(i)}<h3>${esc(w[1])}</h3><small>${esc(w[2])}</small></div>`).join('');
+let view=W.map((_,i)=>i),cur=0;
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;
+  $$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));view=[];const shown=[];
+  $$('.gc').forEach((el,i)=>{const s=c==='All'||el.dataset.c===c;el.classList.toggle('hide',!s);if(s){view.push(i);shown.push(el)}});
+  if(G&&!RM){G.fromTo(shown,{opacity:0,y:30,scale:.95},{opacity:1,y:0,scale:1,duration:.6,stagger:.04,ease:'power3.out',clearProps:'transform'});window.ScrollTrigger&&ScrollTrigger.refresh()}});
+
+// ---------- lightbox ----------
+const lb=$('#lbx');let lenis=null,opener=null;
+const show=(n,dir=0)=>{cur=(n+view.length)%view.length;const w=W[view[cur]];const im=$('#lbImg');im.src=src(w[0]);im.alt=w[1];$('#lbT').textContent=w[1];$('#lbC').textContent=`${w[2]} · ${cur+1} / ${view.length}`;if(G&&!RM)G.fromTo(im,{opacity:0,x:dir*60,scale:dir?1:.94},{opacity:1,x:0,scale:1,duration:.5,ease:'power3.out'})};
+const open=i=>{opener=document.activeElement;if(!view.includes(i))view=W.map((_,j)=>j);lb.classList.add('open');document.body.classList.add('lock');lenis&&lenis.stop();show(view.indexOf(i));if(G&&!RM)G.fromTo(lb,{opacity:0},{opacity:1,duration:.3});lb.querySelector('.x').focus()};
+const close=()=>{lb.classList.remove('open');document.body.classList.remove('lock');lenis&&lenis.start();opener&&opener.focus&&opener.focus()};
+document.addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)open(+t.dataset.i)});
+lb.querySelector('.x').onclick=close;lb.querySelector('.pvb').onclick=()=>show(cur-1,-1);lb.querySelector('.nx').onclick=()=>show(cur+1,1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1,-1);if(e.key==='ArrowRight')show(cur+1,1)});
+lb.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...lb.querySelectorAll('button')];const i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()});
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1),d<0?1:-1)});
+
+// ---------- before/after ----------
+const ba=$('#ba'),rng=ba.querySelector('input');let touched=false;
+const setP=v=>{ba.style.setProperty('--p',v+'%');rng.value=v};
+rng.addEventListener('input',e=>{touched=true;setP(e.target.value)});
+
+// ---------- copy ----------
+$('#copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(EMAIL);b.textContent='Copied!'}catch(_){b.textContent=EMAIL}setTimeout(()=>b.textContent='Copy email',2200)});
+
+// ---------- count-up numbers (works with or without GSAP) ----------
+const fmt=b=>(b.dataset.pre||'')+Math.round(+b.dataset.n)+(b.dataset.s||'');
+const countUp=(b,delay=0)=>{const end=+b.dataset.n,s=b.dataset.s||'';if(RM){b.textContent=end+s;return}if(b._run)return;b._run=1;b.textContent='0'+s;
+  setTimeout(()=>{const t0=performance.now(),D=end>=1000?1800:2200;
+    const step=t=>{const p=Math.min((t-t0)/D,1),e=1-Math.pow(1-p,4);b.textContent=Math.round(end*e)+s;if(p<1)requestAnimationFrame(step);else{b._run=0;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}};requestAnimationFrame(step)},delay)};
+let introDone=false;
+const nio=new IntersectionObserver(es=>es.forEach(x=>{const b=x.target;if(x.isIntersecting){if(!b._seen){b._seen=1;countUp(b,b.closest('.hero')&&!introDone?1300:0)}}else if(!b._run){b._seen=0;b.textContent='0'+(b.dataset.s||'')}}),{threshold:.35});
+let started=false;const startCounts=()=>{if(started)return;started=true;$$('[data-n]').forEach(b=>{b.textContent=(RM?b.dataset.n:'0')+(b.dataset.s||'');nio.observe(b)});setTimeout(()=>introDone=true,1400)};
+// highlight markers
+const hio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){setTimeout(()=>x.target.classList.add('on'),300);hio.unobserve(x.target)}}),{threshold:.8});
+const startHl=()=>$$('.hl').forEach(h=>hio.observe(h));
+
+// ---------- motion toggle ----------
+let loopsAll=[];
+const isStill=()=>document.documentElement.classList.contains('still');
+const setStill=on=>{document.documentElement.classList.toggle('still',on);const b=$('#mtog');b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Play animations':'Pause animations');loopsAll.forEach(l=>on?l.pause():(l.resume?l.resume():l.play()));try{localStorage.setItem('vs-still',on?'1':'0')}catch(_){}};
+$('#mtog').addEventListener('click',()=>setStill(!isStill()));
+
+// ---------- chapters, mobile bar, nav ----------
+const chapLinks=$$('#chap a');
+const cio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)chapLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+chapLinks.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));t&&cio.observe(t)});
+const mbar=$('#mbar');let hideZone=false;
+const zio=new IntersectionObserver(es=>{es.forEach(x=>x.target._v=x.isIntersecting);hideZone=['#courses','#contact'].some(q=>$(q)._v);mb()});
+['#courses','#contact'].forEach(q=>zio.observe($(q)));
+const mb=()=>mbar.classList.toggle('show',scrollY>innerHeight*.8&&!hideZone);
+const nav=$('#nav');let ly=0;
+addEventListener('scroll',()=>{const y=scrollY;nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',y>ly&&y>500&&!lb.classList.contains('open'));ly=y;$('#prog').style.transform=`scaleX(${y/(document.documentElement.scrollHeight-innerHeight)})`;mb()},{passive:true});
+
+// ---------- pointer: cursor, tilt, magnetic, spotlight ----------
+$$('.card,.rev,.crev').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+if(FINE&&!RM){
+  const c=$('#cur');let mx=0,my=0,cx=0,cy=0;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+  (function loop(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;c.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(loop)})();
+  document.addEventListener('mouseover',e=>c.classList.toggle('big',!!e.target.closest('.tile')));
+  document.addEventListener('mousemove',e=>{const t=e.target.closest('.tile');if(t&&!t.closest('.sc')){const r=t.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;t.style.transform=`perspective(900px) rotateY(${(px-.5)*9}deg) rotateX(${(.5-py)*9}deg)`;t.style.setProperty('--gx',px*100+'%');t.style.setProperty('--gy',py*100+'%')}});
+  document.addEventListener('mouseout',e=>{const t=e.target.closest('.tile');if(t&&!t.contains(e.relatedTarget))t.style.transform=''});
+  $$('.mag').forEach(m=>{m.addEventListener('mousemove',e=>{const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});m.addEventListener('mouseleave',()=>m.style.transform='')});
+}
+
+// ---------- split hero title ----------
+const h1=$('#h1');h1.innerHTML=h1.textContent.split(' ').map((w,i)=>`<span class="w${i>=3?' gw':''}" aria-hidden="true">${[...w].map(c=>`<span class="ch">${esc(c)}</span>`).join('')}</span>`+(i===2?'<br>':' ')).join('');
+
+// ---------- live countdown to Feb 1, 2027 (IST) ----------
+const CD_END=Date.parse('2027-02-01T00:00:00+05:30');
+const cdEls={};$$('[data-cd]').forEach(e=>cdEls[e.dataset.cd]=e);
+const pad=n=>String(n).padStart(2,'0');
+const tick=()=>{const ms=CD_END-Date.now();if(ms<=0){$('#cd').innerHTML='<p class="cd-t">The new YouTube rules are now live — start today to reach 8,000 watch hours faster.</p>';return}
+  const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+  const al=$('#alDays');if(al)al.textContent=d+' days left →';
+  cdEls.d.textContent=d;cdEls.h.textContent=pad(h);cdEls.m.textContent=pad(m);cdEls.s.textContent=pad(s);setTimeout(tick,1000-Date.now()%1000)};
+tick();
+
+// ---------- lead form (stays on this page) ----------
+const LM=$('#leadM'),LF=$('#leadForm');let lOpener=null;
+const LOCALFILE=location.protocol==='file:';
+const PREVIEW=LOCALFILE||/claude|claudeusercontent/.test(location.hostname);
+const openLead=(interest)=>{lOpener=document.activeElement;if(interest){const o=[...$('#fInt').options].find(o=>o.value===interest||o.text===interest);if(o)$('#fInt').value=o.value}
+  $('#leadBody').hidden=false;$('#leadDone').hidden=true;LM.hidden=false;document.body.classList.add('lock');lenis&&lenis.stop();
+  requestAnimationFrame(()=>{LM.classList.add('open');$('#fName').focus()})};
+const closeLead=()=>{LM.classList.remove('open');setTimeout(()=>{LM.hidden=true},250);document.body.classList.remove('lock');lenis&&lenis.start();lOpener&&lOpener.focus&&lOpener.focus()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lead]');if(!t)return;e.preventDefault();openLead(t.dataset.lead)});
+LM.querySelector('.lead-x').onclick=closeLead;$('#doneClose').onclick=closeLead;
+LM.addEventListener('click',e=>{if(e.target===LM)closeLead()});
+LM.addEventListener('keydown',e=>{if(e.key==='Escape')closeLead();if(e.key!=='Tab')return;const f=[...LM.querySelectorAll('button,input:not([type=hidden]):not([name=bot-field]),select,textarea')].filter(x=>x.offsetParent);const i=f.indexOf(document.activeElement);
+  if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}});
+const digits=v=>v.replace(/\D/g,'');
+const checks={
+  fName:v=>v.trim().length>=2||'Please enter your name.',
+  fPhone:v=>{const d=digits(v);return (d.length===10&&/^[6-9]/.test(d))||(d.length>=11&&d.length<=13)||'Enter a valid WhatsApp number, e.g. 98765 43210.'},
+  fEmail:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||'Enter a valid email, e.g. you@gmail.com.'
+};
+const showErr=(id,msg)=>{const el=$('#'+id),e=$('#'+el.getAttribute('aria-describedby'));e.textContent=msg===true?'':msg;el.setAttribute('aria-invalid',msg===true?'false':'true')};
+Object.keys(checks).forEach(id=>{const el=$('#'+id);el.addEventListener('blur',()=>{if(el.value)showErr(id,checks[id](el.value))});el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')showErr(id,checks[id](el.value))})});
+LF.addEventListener('submit',async e=>{e.preventDefault();$('#fErr').textContent='';
+  let first=null;Object.keys(checks).forEach(id=>{const r=checks[id]($('#'+id).value);showErr(id,r);if(r!==true&&!first)first=$('#'+id)});
+  const ok=$('#fOk').checked;$('#eOk').textContent=ok?'':'Please tick this box so I can contact you.';if(!ok&&!first)first=$('#fOk');
+  if(first){first.focus();return}
+  const btn=LF.querySelector('.send');btn.disabled=true;btn.classList.add('busy');btn.querySelector('span').textContent='Sending…';
+  const nm=$('#fName').value.trim().split(' ')[0];
+  const done=()=>{$('#doneTitle').textContent='Thank you, '+nm+'!';$('#leadBody').hidden=true;$('#leadDone').hidden=false;$('#doneClose').focus();LF.reset();
+    const r=$('#leadDone');if(G&&!RM)G.from(r.children,{y:24,opacity:0,stagger:.08,duration:.5,ease:'back.out(1.8)'})};
+  try{
+    if(PREVIEW){await new Promise(r=>setTimeout(r,700));$('#doneTxt').textContent=LOCALFILE?'You opened the site from your computer, so nothing was sent. The form works once the site is live on Netlify.':'This is the preview copy, so nothing was sent. Once the site is live on Netlify, details sent here reach you instantly.';done();}
+    else{const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(LF)).toString()});
+      if(!res.ok){const er=new Error(res.status);er.status=res.status;throw er}$('#doneTxt').textContent='Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
+  }catch(err){console.warn('Lead form error',err);$('#fErr').textContent=err.status===404?'Sorry, the form isn\'t switched on yet. Please try again later or message me on Instagram.':'Sorry, that didn\'t send. Please check your internet and try again.'}
+  finally{btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent='Send my details'}
+});
+
+// ---------- boot ----------
+const ld=$('#loader');
+const finish=()=>{document.body.classList.remove('lock');startCounts();startHl();lenis&&lenis.start()};
+if(!G||RM){
+  document.documentElement.classList.add('nogsap');ld.remove();finish();setP(50);
+  loopsAll=RM?[]:$$('.row,.ktrack').map((r,i)=>r.animate([{transform:'translateX(0)'},{transform:'translateX(-50%)'}],{duration:60000+i*9000,iterations:Infinity,direction:i%2?'reverse':'normal'}));
+  try{if(localStorage.getItem('vs-still')==='1')setStill(true)}catch(_){}
+}else{
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);lenis.stop();
+    document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:-70,duration:1.3})}});}
+  // intro
+  const o={v:0},tl=gsap.timeline();
+  ld.addEventListener('click',()=>tl.progress(.5));
+  tl.to(o,{v:100,duration:.7,ease:'power2.inOut',onUpdate:()=>$('#ldn').textContent=Math.round(o.v)+'%'})
+    .to('#loader .in',{y:-24,opacity:0,duration:.3})
+    .to(ld,{clipPath:'inset(0 0 100% 0)',duration:.8,ease:'expo.inOut',onComplete:()=>{ld.remove();finish()}})
+    .from('#h1 .ch',{yPercent:120,rotateX:-80,opacity:0,duration:1,stagger:.025,ease:'expo.out'},'-=.4')
+    .from('.h-in',{y:30,opacity:0,duration:.8,stagger:.08,ease:'power3.out'},'-=.75')
+    .from('#wall .row',{x:i=>i%2?-280:280,opacity:0,duration:1.4,stagger:.1,ease:'power3.out'},'-=1')
+    .from('nav',{y:-80,opacity:0,duration:.6,clearProps:'transform,opacity'},'-=1.2')
+    .from('.hstats>div',{scale:0,rotate:i=>[-25,20,-15][i],duration:.7,stagger:.12,ease:'back.out(2)',clearProps:'transform'},'-=1.1')
+    .from('.chip',{scale:0,rotate:-20,duration:.6,ease:'back.out(2)',clearProps:'transform'},'-=1');
+  // loops + scroll velocity
+  const loops=$$('#wall .row').map((r,i)=>gsap.fromTo(r,{xPercent:i%2?-50:0},{xPercent:i%2?0:-50,duration:75+i*15,ease:'none',repeat:-1}));
+  const kl=[gsap.to('#k1',{xPercent:-50,duration:24,ease:'none',repeat:-1}),gsap.fromTo('#k2',{xPercent:-50},{xPercent:0,duration:28,ease:'none',repeat:-1})];
+  const all=[...loops,...kl];loopsAll=all;
+  ScrollTrigger.create({onUpdate:s=>{if(isStill())return;const v=Math.min(Math.abs(s.getVelocity())/200,6);all.forEach(l=>{gsap.to(l,{timeScale:1+v,duration:.2,overwrite:true});gsap.to(l,{timeScale:1,duration:1.2,delay:.2})})}});
+  ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onLeave:()=>loops.forEach(l=>l.pause()),onEnterBack:()=>{if(!isStill())loops.forEach(l=>l.resume())}});
+  document.addEventListener('visibilitychange',()=>document.hidden?all.forEach(l=>l.pause()):(!isStill()&&all.forEach(l=>l.resume())));
+  gsap.to('#wall',{yPercent:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-t',{y:-90,opacity:.25,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  if(FINE){const gx1=gsap.quickTo('.g1','x',{duration:1.4}),gy1=gsap.quickTo('.g1','y',{duration:1.4}),gx2=gsap.quickTo('.g2','x',{duration:1.8}),gy2=gsap.quickTo('.g2','y',{duration:1.8});
+    $('.hero').addEventListener('mousemove',e=>{const nx=e.clientX/innerWidth-.5,ny=e.clientY/innerHeight-.5;gx1(nx*120);gy1(ny*100);gx2(nx*-140);gy2(ny*-90)})}
+  // section heads & reveals
+  $$('.rh').forEach(h=>gsap.from(h,{yPercent:105,duration:1.1,ease:'power4.out',scrollTrigger:{trigger:h.parentNode,start:'top 88%'}}));
+  $$('.kick').forEach(k=>gsap.from(k,{scale:.4,rotate:-14,opacity:0,duration:.6,ease:'back.out(2.2)',clearProps:'transform',scrollTrigger:{trigger:k,start:'top 92%'}}));
+  $$('.rv').forEach(el=>gsap.from(el,{y:36,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
+  // courses
+  gsap.from('#cgrid .card',{y:110,opacity:0,duration:1.1,stagger:.12,ease:'power4.out',clearProps:'transform',scrollTrigger:{trigger:'#cgrid',start:'top 85%'}});
+  gsap.from('#cgrid .ico',{scale:0,rotate:-45,duration:.8,stagger:.12,ease:'back.out(2)',scrollTrigger:{trigger:'#cgrid',start:'top 80%'}});
+  // timeline draw
+  gsap.fromTo('#tlFill',{scaleY:0},{scaleY:1,ease:'none',scrollTrigger:{trigger:'#tl',start:'top 75%',end:'bottom 55%',scrub:true}});
+  gsap.from('#tl li',{x:80,opacity:0,duration:.9,stagger:.14,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:'#tl',start:'top 80%'}});
+  // reviews
+  gsap.from('#revs .rev',{y:90,opacity:0,rotate:i=>i%2?6:-6,duration:1,stagger:.12,ease:'back.out(1.4)',clearProps:'transform',scrollTrigger:{trigger:'#revs',start:'top 84%'}});
+  gsap.from('#revs .stars svg',{scale:0,duration:.45,stagger:.035,ease:'back.out(2.5)',scrollTrigger:{trigger:'#revs',start:'top 72%'}});
+  // ai + mentor
+  gsap.from('#mods li',{x:80,opacity:0,duration:.9,stagger:.1,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:'#mods',start:'top 80%'}});
+  gsap.from('#mcard',{clipPath:'inset(10% 10% 10% 10% round 28px)',opacity:0,duration:1.2,ease:'expo.out',clearProps:'clipPath',scrollTrigger:{trigger:'#mcard',start:'top 82%'}});
+  // results
+  gsap.from('.fact',{y:60,opacity:0,duration:.9,stagger:.1,ease:'back.out(1.6)',clearProps:'transform',scrollTrigger:{trigger:'.facts',start:'top 85%'}});
+  // stacking hits
+  const scs=$$('.sc');
+  scs.forEach((sc,i)=>{if(i===scs.length-1)return;gsap.to(sc.querySelector('.tile'),{scale:.86+i*.02,filter:'brightness(.45)',ease:'none',scrollTrigger:{trigger:scs[i+1],start:'top bottom',end:'top '+(100+(i+1)*16)+'px',scrub:true}})});
+  scs.forEach(sc=>gsap.from(sc.querySelector('.tile'),{y:100,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:sc,start:'top 92%'}}));
+  // pinned reel
+  gsap.matchMedia().add('(min-width:761px)',()=>{const tr=$('#reelIn');
+    gsap.to(tr,{x:()=>-(tr.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'#reel',start:'top top',end:()=>'+='+(tr.scrollWidth-innerWidth),pin:true,scrub:1,invalidateOnRefresh:true}})});
+  // before/after sweep
+  const p={v:0};setP(0);
+  gsap.to(p,{keyframes:[{v:100,duration:1.2},{v:15,duration:1},{v:50,duration:.8}],ease:'power2.inOut',scrollTrigger:{trigger:'#ba',start:'top 70%'},onUpdate:()=>{if(!touched)setP(p.v)}});
+  // portfolio clip reveal
+  ScrollTrigger.batch('.gc',{start:'top 92%',once:true,onEnter:b=>{gsap.from(b,{y:50,opacity:0,duration:.9,stagger:.07,ease:'power3.out'});gsap.fromTo(b.map(c=>c.querySelector('.tile')),{clipPath:'inset(100% 0% 0% 0% round 18px)'},{clipPath:'inset(0% 0% 0% 0% round 18px)',duration:1.2,stagger:.07,ease:'expo.out',clearProps:'clipPath'});gsap.from(b.map(c=>c.querySelector('.tile img')),{scale:1.35,duration:1.5,stagger:.07,ease:'expo.out',clearProps:'transform'})}});
+  // client reviews
+  gsap.from('#creviews .cgrid3 .rev',{y:80,opacity:0,duration:1,stagger:.12,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:'#creviews .cgrid3',start:'top 88%'}});
+  gsap.from('#creviews .crev',{clearProps:'transform',y:80,opacity:0,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'#creviews',start:'top 85%'}});
+  gsap.from('#creviews .shot',{clipPath:'inset(0 100% 0 0)',duration:1.3,ease:'expo.inOut',clearProps:'clipPath',scrollTrigger:{trigger:'#creviews',start:'top 80%'}});
+  // outline text
+  gsap.fromTo('#ot1',{xPercent:0},{xPercent:-32,ease:'none',scrollTrigger:{trigger:'.otext',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.fromTo('#ot2',{xPercent:-32},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.otext',start:'top bottom',end:'bottom top',scrub:true}});
+  // urgency
+  gsap.from('.cbox2',{y:70,opacity:0,rotate:i=>i?8:-8,duration:1,stagger:.18,ease:'back.out(1.5)',clearProps:'transform',scrollTrigger:{trigger:'.cmp',start:'top 85%'}});
+  gsap.from('.arrow',{scale:0,rotate:-180,duration:.8,ease:'back.out(2)',clearProps:'transform',scrollTrigger:{trigger:'.cmp',start:'top 80%'}});
+  gsap.from('.cd-row>div',{y:50,opacity:0,duration:.7,stagger:.08,ease:'back.out(2)',scrollTrigger:{trigger:'#cd',start:'top 90%'}});
+  // pricing, faq, contact
+  gsap.from('#plans .card',{y:90,opacity:0,duration:1,stagger:.1,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:'#plans',start:'top 84%'}});
+  gsap.from('#faqList details',{y:30,opacity:0,duration:.7,stagger:.07,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:'#faqList',start:'top 86%'}});
+  gsap.from('#slist a',{y:40,opacity:0,rotate:-12,duration:.7,stagger:.07,ease:'back.out(1.8)',clearProps:'transform',scrollTrigger:{trigger:'#slist',start:'top 92%'}});
+  addEventListener('load',()=>ScrollTrigger.refresh());
+  try{if(localStorage.getItem('vs-still')==='1')setStill(true)}catch(_){}
+}
+}
+</script>
+</body>
+</html>
