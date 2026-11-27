@@ -879,7 +879,7 @@ const REV=[
 ];
 const who=(n,url,h,c1,c2)=>`<a class="who" href="${url}" target="_blank" rel="noopener"><span class="av" style="background:linear-gradient(135deg,${c1},${c2})" aria-hidden="true">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${YTI} @${esc(h)}</small></span></a>`;
 $('#revs').innerHTML=`<article class="rev mine"><span class="badge">My channel</span><div class="rstat big">Monetized in 30 days</div><blockquote>I monetized my own channel in 30 days with this exact system — the same thumbnails, editing and upload process I teach in the course.</blockquote>${who('Venkatesh Sakaray',SOC[0][3],'VenkateshSakaray','#2f80ff','#22d3ee')}</article>`+
- REV.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[3])}</div>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</article>`).join('');
+ REV.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[3])}</div>${who(r[0],'https://www.youtube.com/@'+r[1]+'?sub_confirmation=1',r[1],r[4],r[5])}</article>`).join('');
 
 // ---------- client (thumbnail) reviews ----------
 const CREV=[
@@ -890,8 +890,8 @@ const CREV=[
 ];
 const QM='<svg class="qmark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 6C6.5 7.4 4.5 10 4.5 13.6V18h5.6v-5.4H7.4c.1-2 1.3-3.6 3.3-4.6zm9 0c-3.1 1.4-5.1 4-5.1 7.6V18h5.6v-5.4h-2.7c.1-2 1.3-3.6 3.3-4.6z"/></svg>';
 const [cf,...crest]=CREV;
-$('#creviews').innerHTML=[cf].map(r=>`<article class="crev"><div class="shot mosaic">${r[3].map(k=>`<img src="img/${k}-s.webp" alt="" loading="lazy" decoding="async">`).join('')}<span class="tag">From my portfolio</span></div><div class="body">${QM}<div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</div></article>`).join('')+
- `<div class="revs cgrid3">${crest.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[6])}</div>${who(r[0],'https://www.youtube.com/@'+r[1],r[1],r[4],r[5])}</article>`).join('')}</div>`;
+$('#creviews').innerHTML=[cf].map(r=>`<article class="crev"><div class="shot mosaic">${r[3].map(k=>`<img src="img/${k}-s.webp" alt="" loading="lazy" decoding="async">`).join('')}<span class="tag">From my portfolio</span></div><div class="body">${QM}<div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote>${who(r[0],'https://www.youtube.com/@'+r[1]+'?sub_confirmation=1',r[1],r[4],r[5])}</div></article>`).join('')+
+ `<div class="revs cgrid3">${crest.map(r=>`<article class="rev"><div class="stars" role="img" aria-label="5 out of 5 stars">${STAR.repeat(5)}</div><blockquote>“${esc(r[2])}”</blockquote><div class="rstat">${esc(r[6])}</div>${who(r[0],'https://www.youtube.com/@'+r[1]+'?sub_confirmation=1',r[1],r[4],r[5])}</article>`).join('')}</div>`;
 
 // ---------- thumbnails ----------
 const W=[
