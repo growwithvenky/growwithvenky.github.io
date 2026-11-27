@@ -99,6 +99,11 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .glow{display:none}
 .gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.12) 1.5px,transparent 1.5px);background-size:72px 72px;pointer-events:none}
 .hero-t{position:relative;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.alert{position:relative;z-index:2}
+.toprow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-bottom:24px}
+.toprow .chip{margin-bottom:0}
+.soc-top{gap:8px}
+.soc-top a{width:44px;height:44px}
 .chip{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;box-shadow:3px 3px 0 #0a0a0a;font-weight:700;font-size:15px;text-decoration:none;margin-bottom:24px;transform:rotate(-1.5deg)}
 .chip i{width:30px;height:21px;border-radius:6px;background:#ff0000;display:grid;place-items:center}
 .chip i::after{content:"";border-left:7px solid #fff;border-block:4.5px solid transparent;margin-left:1px}
@@ -328,7 +333,7 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .cd-row span{font-weight:700;font-size:13px}
 .ul li b{font-weight:700}
 @media(max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);margin:0 auto}.cd-row>div{min-width:0;flex:1}}
-.alert{display:flex;align-items:center;gap:12px;flex-wrap:wrap;width:fit-content;max-width:100%;margin-bottom:18px;padding:8px 10px;border-radius:14px;background:#ff2d2d;color:#fff;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
+.alert{display:flex;align-items:center;gap:12px;flex-wrap:wrap;width:fit-content;max-width:100%;margin-bottom:26px;padding:8px 10px;border-radius:14px;background:#ff2d2d;color:#fff;border:3px solid #0a0a0a;box-shadow:5px 5px 0 #0a0a0a;text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
 .alert:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #0a0a0a}
 .alert .lv{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#ff2d2d;border-radius:8px;padding:2px 8px;font-weight:700}
 .alert .lv i{width:8px;height:8px;border-radius:50%;background:#ff2d2d;animation:blink 1s steps(2) infinite}
@@ -340,7 +345,7 @@ nav:not(.solid) .links .btn{background:var(--yel);color:#0a0a0a}
 .lead-m{position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:16px;background:rgba(10,10,10,.7);backdrop-filter:blur(4px);opacity:0;transition:opacity .25s}
 .lead-m[hidden]{display:none}
 .lead-m.open{opacity:1}
-.lead-card{position:relative;width:min(620px,100%);max-height:calc(100svh - 32px);overflow:auto;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:22px;box-shadow:10px 10px 0 var(--cob);padding:30px clamp(20px,4vw,36px);transform:translateY(30px) scale(.96) rotate(-1deg);transition:transform .45s cubic-bezier(.2,.9,.25,1.2)}
+.lead-card{position:relative;width:min(620px,100%);max-height:calc(100svh - 32px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:22px;box-shadow:10px 10px 0 var(--cob);padding:30px clamp(20px,4vw,36px);transform:translateY(30px) scale(.96) rotate(-1deg);transition:transform .45s cubic-bezier(.2,.9,.25,1.2)}
 .lead-m.open .lead-card{transform:none}
 .lead-card h3{font-size:clamp(26px,3.4vw,36px);text-transform:uppercase}
 .lead-sub{color:#3b3f4f;margin:8px 0 20px}
@@ -425,7 +430,7 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
 @media(max-width:1100px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid3 .rev:last-child{grid-column:span 2}.plans{grid-template-columns:repeat(2,minmax(0,1fr))}.slist{grid-template-columns:repeat(3,minmax(0,1fr))}.links a.u{padding:0 8px}}
 @media(max-width:960px){.hero-side{grid-template-columns:minmax(0,1fr)}.hero-t,.detail,.mcard{grid-template-columns:minmax(0,1fr)}.hero .soc{justify-content:flex-start}.m-right{border-left:0;border-top:3px solid #0a0a0a}.cgrid{grid-template-columns:minmax(0,1fr);max-width:560px}.card.pop{transform:rotate(-.6deg)}.card.pop:hover{transform:translate(-4px,-4px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links a.u{display:none}}
 @media(max-width:760px){.reel{overflow-x:auto;scroll-snap-type:x mandatory}.reel .tile,.reel-intro{scroll-snap-align:start}.lbx .pvb,.lbx .nx{top:auto;bottom:14px}.tile .cap{transform:none}.mbar{display:flex}footer{padding-bottom:100px}.crev{grid-template-columns:minmax(0,1fr)}.crev .shot{border-right:0;border-bottom:3px solid #0a0a0a;min-height:0}}
-@media(max-width:560px){.ncta .l{display:none}.ncta .s{display:inline}.logo{font-size:16px}.logo i{width:34px;height:24px}nav{padding-left:10px}.links .btn{padding:0 14px}.mtog{width:44px;height:44px}.grid,.plans,.revs{grid-template-columns:minmax(0,1fr)}.rev.mine,.cgrid3 .rev:last-child{grid-column:auto}.slist{grid-template-columns:minmax(0,1fr)}.fact{padding:18px 14px}.tl li{flex-direction:column;gap:8px}.hstats>div{padding:10px 14px}.plans .card.pop{transform:rotate(.6deg)}}
+@media(max-width:560px){.hero{padding-top:92px;min-height:0}.wall{padding:44px 0 60px}.ncta .l{display:none}.ncta .s{display:inline}.logo{font-size:16px}.logo i{width:34px;height:24px}nav{padding-left:10px}.links .btn{padding:0 14px}.mtog{width:44px;height:44px}.grid,.plans,.revs{grid-template-columns:minmax(0,1fr)}.rev.mine,.cgrid3 .rev:last-child{grid-column:auto}.slist{grid-template-columns:minmax(0,1fr)}.fact{padding:18px 14px}.tl li{flex-direction:column;gap:8px}.hstats>div{padding:10px 14px}.plans .card.pop{transform:rotate(.6deg)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#loader{display:none}.hl{background-size:100% 100%;color:#0a0a0a}}
 </style>
 </head>
@@ -466,7 +471,7 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
   <div class="hero-t">
     <div>
       <a class="alert h-in" href="#rules"><span class="lv"><i></i>LIVE</span><span class="at">New YouTube rules from Feb 1, 2027: <b>8,000 watch hours</b> needed. Enroll before it's late</span><span class="al" id="alDays"></span></a>
-      <a class="chip h-in" data-l="yt" target="_blank" rel="noopener"><i></i>@VenkateshSakaray on YouTube<span class="dot"></span></a>
+      <div class="toprow h-in"><a class="chip" data-l="yt" target="_blank" rel="noopener"><i></i>@VenkateshSakaray on YouTube<span class="dot"></span></a><ul class="soc soc-top" data-soc aria-label="Follow me"></ul></div>
       <h1 id="h1" aria-label="Grow your channel. Get monetized.">Grow your channel. Get monetized.</h1>
     </div>
     <div class="hero-side">
@@ -480,7 +485,6 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
       <div><b data-n="44" data-s="K+">44K+</b><span>subscribers gained</span></div>
       <div><b data-n="3">3</b><span>courses & mentorship</span></div>
     </div>
-    <ul class="soc h-in" data-soc></ul>
   </div>
   <div class="wall" id="wall" aria-hidden="true"></div>
 </header>
@@ -777,7 +781,7 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
 <div class="mbar" id="mbar"><b><i class="ldot"></i>Rules change <span>Feb 1</span></b><a class="btn btn-p" href="#courses">Enroll now</a></div>
 
 <div class="lead-m" id="leadM" role="dialog" aria-modal="true" aria-labelledby="leadTitle" hidden>
-  <div class="lead-card">
+  <div class="lead-card" data-lenis-prevent>
     <button class="lead-x" type="button" aria-label="Close form"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     <div id="leadBody">
       <span class="kick">Takes 20 seconds</span>
@@ -820,7 +824,7 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
   </div>
 </div>
 
-<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Thumbnail viewer">
+<div class="lbx" id="lbx" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Thumbnail viewer">
   <button class="x" type="button" aria-label="Close viewer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   <button class="pvb" type="button" aria-label="Previous thumbnail"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
   <button class="nx" type="button" aria-label="Next thumbnail"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
