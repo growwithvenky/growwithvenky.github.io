@@ -762,21 +762,21 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
         <span class="fmt">9:16 · 1080×1920</span><h3>Shorts thumbnail</h3>
         <div class="price-l"><b>₹<span data-n="199">199</span></b><span>per cover</span></div>
         <ul class="ul"><li>Vertical, face-first layout</li><li>Bold 2–3 word hook</li><li>High-quality export</li></ul>
-        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="Shorts thumbnail (₹199)">Order now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-pay="shorts">Order now</a></div>
       </article>
       <article class="card">
         <div class="pv"><img class="wide" src="img/student-vs-employee-s.webp" alt=""></div>
         <span class="fmt">16:9 · 1280×720 HD</span><h3>1 thumbnail</h3>
         <div class="price-l"><b>₹<span data-n="399">399</span></b><span>one thumbnail</span></div>
         <ul class="ul"><li>Fully custom, high quality</li><li>Cutout, scene, grade & lighting</li><li>Revisions included</li></ul>
-        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="1 thumbnail (₹399)">Order now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-pay="t1">Order now</a></div>
       </article>
       <article class="card">
         <div class="pv"><img class="wide" src="img/jupiter-110-s.webp" alt="" style="height:68px"><img class="wide" src="img/meteor-350-s.webp" alt="" style="height:68px"></div>
         <span class="fmt">16:9 · 2 thumbnails</span><h3>2 thumbnails</h3>
         <div class="price-l"><b>₹<span data-n="749">749</span></b><span>two thumbnails</span></div><span class="save">Save ₹49</span>
         <ul class="ul"><li>Two videos, or A/B test one</li><li>Consistent channel style</li><li>Revisions included</li></ul>
-        <div class="btns"><a class="btn btn-o" href="#lead" data-lead="2 thumbnails (₹749)">Order now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#lead" data-pay="t2">Order now</a></div>
       </article>
       <article class="card pop">
         <span class="badge">Best value</span>
@@ -785,7 +785,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
         <div class="price-l"><b class="gt">₹<span data-n="999">999</span></b><span>three thumbnails</span></div>
         <span class="save">Save ₹198 vs single</span>
         <ul class="ul"><li>Three high-quality thumbnails</li><li>Perfect for a series or A/B test</li><li>Priority delivery</li></ul>
-        <div class="btns"><a class="btn btn-p" href="#lead" data-lead="3 thumbnails (₹999)">Order now</a></div>
+        <div class="btns"><a class="btn btn-p" href="#lead" data-pay="t3">Order now</a></div>
       </article>
     </div>
   </div>
@@ -801,10 +801,10 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <details><summary>Can I ask doubts during the course?</summary><p class="ans">Yes. Every course includes one-on-one doubt clearing — ask me your doubts and I'll clear them personally, so you never get stuck.</p></details>
       <details><summary>How long can I access a course?</summary><p class="ans">The 30-day monetization plan comes with 1 year of access — every lesson, for 12 months from the day your payment is approved.</p></details>
       <details><summary>How do I join a course or book mentorship?</summary><p class="ans">Click "Enroll now" or "Book now" and pay by UPI (scan the QR or pay to venkateshsakaray@ybl). In the same window, send your name, Gmail, WhatsApp number and the UPI transaction ID. I check the payment and unlock your access within 24 hours.</p></details>
-      <details><summary>How do I order a thumbnail?</summary><p class="ans">Pick a pack in Thumbnail pricing, click "Order now" and fill in the short form. I'll contact you on WhatsApp to collect your video title, photos and deadline.</p></details>
+      <details><summary>How do I order a thumbnail?</summary><p class="ans">Pick a pack in Thumbnail pricing, click "Order now" and pay by UPI (scan the QR or pay to venkateshsakaray@ybl). Then send your details and the UPI transaction ID in the same window. I'll confirm and message you on WhatsApp to collect your photos, video title and deadline.</p></details>
       <details><summary>Can I ask for changes on thumbnails?</summary><p class="ans">Yes. Every thumbnail pack includes revisions so the final design matches your video.</p></details>
       <details><summary>Do you make YouTube Shorts thumbnails?</summary><p class="ans">Yes — vertical 1080×1920 Shorts covers are ₹199 each.</p></details>
-      <details><summary>How do I pay?</summary><p class="ans">By UPI — PhonePe, Google Pay, Paytm or any UPI app. UPI ID: venkateshsakaray@ybl (Venkatesh Sakaray). For thumbnail orders I confirm your brief first, then share payment details.</p></details>
+      <details><summary>How do I pay?</summary><p class="ans">By UPI — PhonePe, Google Pay, Paytm or any UPI app. UPI ID: venkateshsakaray@ybl (Venkatesh Sakaray). Courses, mentorship and thumbnail orders are all paid the same way, right on this site.</p></details>
     </div>
   </div>
 </section>
@@ -846,7 +846,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
             <small class="pnote2">Scan the QR, or pay to the UPI ID. Enter the amount exactly.</small>
           </div>
         </div>
-        <p class="pstep"><b>2</b><span>After paying, send your details and the transaction ID below. I'll verify and unlock your access within 24 hours.</span></p>
+        <p class="pstep"><b>2</b><span id="payStep2">After paying, send your details and the transaction ID below. I'll verify and unlock your access within 24 hours.</span></p>
       </div>
       <form name="lead" id="leadForm" method="POST" novalidate>
                 <p class="hp" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
@@ -870,7 +870,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
             <option>Other question</option>
           </select></div>
         <div class="f"><label for="fCh">YouTube channel link <span class="opt">(optional)</span></label><input id="fCh" name="channel" type="url" inputmode="url" placeholder="youtube.com/@yourchannel"></div>
-        <div class="f"><label for="fMsg">Anything you want to tell me <span class="opt">(optional)</span></label><textarea id="fMsg" name="message" rows="3" placeholder="Video title, deadline, your doubts…"></textarea></div>
+        <div class="f"><label for="fMsg" id="lMsg">Anything you want to tell me <span class="opt">(optional)</span></label><textarea id="fMsg" name="message" rows="3" placeholder="Video title, deadline, your doubts…"></textarea></div>
         <label class="consent"><input type="checkbox" id="fOk" name="consent" value="yes" required aria-describedby="eOk"><span>I agree to be contacted on WhatsApp/email about my enquiry.</span></label>
         <small class="err" id="eOk"></small>
         <button class="btn btn-p send" type="submit"><span>Send my details</span></button>
@@ -1062,12 +1062,16 @@ const LOCALFILE=location.protocol==='file:';
 const PREVIEW=LOCALFILE||/claude|claudeusercontent/.test(location.hostname);
 const UPI='venkateshsakaray@ybl';
 const PAY={plan:{name:'30-day monetization plan',opt:'30-day monetization plan (₹999)',amt:999,title:'Enroll: 30-day plan',sub:'₹999 · 1 year access · lessons + 1:1 doubt clearing'},
-  mentor:{name:'1:1 mentorship – 1 hour',opt:'1:1 mentorship – 1 hour (₹249)',amt:249,title:'Book 1:1 mentorship',sub:'₹249 · 1-hour one-on-one call on your channel'}};
+  mentor:{name:'1:1 mentorship – 1 hour',opt:'1:1 mentorship – 1 hour (₹249)',amt:249,title:'Book 1:1 mentorship',sub:'₹249 · 1-hour one-on-one call on your channel'},
+  shorts:{name:'Shorts thumbnail',opt:'Shorts thumbnail (₹199)',amt:199,title:'Order: Shorts thumbnail',sub:'₹199 · vertical 1080×1920 Shorts cover',thumb:1},
+  t1:{name:'1 thumbnail',opt:'1 thumbnail (₹399)',amt:399,title:'Order: 1 thumbnail',sub:'₹399 · high-CTR 16:9 thumbnail, revisions included',thumb:1},
+  t2:{name:'2 thumbnails',opt:'2 thumbnails (₹749)',amt:749,title:'Order: 2 thumbnails',sub:'₹749 · two high-CTR thumbnails, revisions included',thumb:1},
+  t3:{name:'3 thumbnails',opt:'3 thumbnails (₹999)',amt:999,title:'Order: 3 thumbnails',sub:'₹999 · three thumbnails, priority delivery',thumb:1}};
 let payMode=null;
 const drawQr=()=>{const b=$('#qrBox');if(b.firstChild)return;const h=b.dataset.q,n=45;let bits='';for(const c of h)bits+=parseInt(c,16).toString(2).padStart(4,'0');let d='';for(let y=0;y<n;y++){let x=0;while(x<n){if(bits[y*n+x]==='1'){const s=x;while(x<n&&bits[y*n+x]==='1')x++;d+=`M${s} ${y}h${x-s}v1h-${x-s}z`}else x++}}b.innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 ${n+6} ${n+6}" shape-rendering="crispEdges" aria-hidden="true"><rect x="-3" y="-3" width="${n+6}" height="${n+6}" fill="#fff"/><path fill="#0a0a0a" d="${d}"/></svg>`};
 const setPay=k=>{payMode=k?PAY[k]:null;const p=payMode;$('#payBox').hidden=!p;$('#utrF').hidden=!p;$('#intF').hidden=!!p;$('#fUtr').required=!!p;
   $('#leadTitle').textContent=p?p.title:'Send me your details';$('#leadSub').textContent=p?p.sub:'I\'ll personally contact you on WhatsApp or email with the next steps.';
-  $('#lEmail').textContent=p?'Gmail ID * (access is given on this)':'Email *';LF.querySelector('.send span').textContent=p?'Submit payment details':'Send my details';
+  $('#lEmail').textContent=p?(p.thumb?'Email *':'Gmail ID * (access is given on this)'):'Email *';$('#lMsg').innerHTML=p&&p.thumb?'Video title &amp; deadline <span class="opt">(photos: send on WhatsApp after this)</span>':'Anything you want to tell me <span class="opt">(optional)</span>';$('#payStep2').textContent=p&&p.thumb?'After paying, send your details and the transaction ID below. I\'ll confirm and message you on WhatsApp to collect your photos.':'After paying, send your details and the transaction ID below. I\'ll verify and unlock your access within 24 hours.';LF.querySelector('.send span').textContent=p?'Submit payment details':'Send my details';
   if(p){drawQr();$('#payAmt').textContent='₹'+p.amt;$('#payApp').href='upi://pay?pa='+UPI+'&pn=Venkatesh%20Sakaray&am='+p.amt+'.00&cu=INR&tn='+encodeURIComponent(p.name);$('#payApp').textContent='Pay ₹'+p.amt+' through UPI app';$('#fInt').value=p.opt}};
 $('#upiCopy').addEventListener('click',async()=>{const b=$('#upiCopy');try{await navigator.clipboard.writeText(UPI);b.textContent='Copied ✓'}catch(_){const r=document.createRange();r.selectNodeContents($('#upiId'));const sl=getSelection();sl.removeAllRanges();sl.addRange(r);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',2000)});
 const openLead=(interest,pay)=>{lOpener=document.activeElement;setPay(pay||null);if(interest&&!pay){const o=[...$('#fInt').options].find(o=>o.value===interest||o.text===interest);if(o)$('#fInt').value=o.value}
@@ -1104,7 +1108,7 @@ LF.addEventListener('submit',async e=>{e.preventDefault();$('#fErr').textContent
         Name:fd.get('name'),WhatsApp:fd.get('phone'),Email:fd.get('email'),'Interested in':fd.get('interest'),Channel:fd.get('channel')||'-',Message:fd.get('message')||'-',Consent:fd.get('consent')?'Yes':'No',Page:location.href,'Sent at':new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})};
       const res=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
       const js=await res.json().catch(()=>({}));
-      if(!res.ok||String(js.success)!=='true'){const er=new Error(js.message||res.status);er.status=res.status;throw er}$('#doneTxt').textContent=pm?'Payment details received. I\'ll verify your payment and send your access on Gmail/WhatsApp within 24 hours.':'Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
+      if(!res.ok||String(js.success)!=='true'){const er=new Error(js.message||res.status);er.status=res.status;throw er}$('#doneTxt').textContent=pm?(pm.thumb?'Payment details received. I\'ll confirm your order and message you on WhatsApp to collect your photos and title.':'Payment details received. I\'ll verify your payment and send your access on Gmail/WhatsApp within 24 hours.'):'Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
   }catch(err){console.warn('Lead form error',err);$('#fErr').textContent='Sorry, that didn\'t send. Please check your internet and try again, or message me on Instagram @venkatesh_sakaray.'}
   finally{btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent=payMode?'Submit payment details':'Send my details'}
 });
