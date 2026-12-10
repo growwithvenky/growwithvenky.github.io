@@ -441,6 +441,25 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
 @media(max-width:960px){.hero-side{grid-template-columns:minmax(0,1fr)}.hero-t,.detail,.mcard{grid-template-columns:minmax(0,1fr)}.hero .soc{justify-content:flex-start}.m-right{border-left:0;border-top:3px solid #0a0a0a}.cgrid{grid-template-columns:minmax(0,1fr);max-width:560px}.card.pop{transform:rotate(-.6deg)}.card.pop:hover{transform:translate(-4px,-4px)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links a.u{display:none}}
 @media(max-width:760px){.reel{overflow-x:auto;scroll-snap-type:x mandatory}.reel .tile,.reel-intro{scroll-snap-align:start}.lbx .pvb,.lbx .nx{top:auto;bottom:14px}.tile .cap{transform:none}.mbar{display:flex}footer{padding-bottom:100px}.crev{grid-template-columns:minmax(0,1fr)}.crev .shot{border-right:0;border-bottom:3px solid #0a0a0a;min-height:0}}
 @media(max-width:560px){.hero{padding-top:92px;min-height:0}.wall{padding:44px 0 60px}.ncta .l{display:none}.ncta .s{display:inline}.logo{font-size:16px}.logo i{width:34px;height:24px}nav{padding-left:10px}.links .btn{padding:0 14px}.mtog{width:44px;height:44px}.grid,.plans,.revs{grid-template-columns:minmax(0,1fr)}.rev.mine,.cgrid3 .rev:last-child{grid-column:auto}.slist{grid-template-columns:minmax(0,1fr)}.fact{padding:18px 14px}.tl li{flex-direction:column;gap:8px}.hstats>div{padding:10px 14px}.plans .card.pop{transform:rotate(.6deg)}}
+.lvl.soon{background:var(--yel);color:#0a0a0a;border:2px solid #0a0a0a}
+.paybox{border:3px solid #0a0a0a;border-radius:16px;padding:16px;margin:0 0 18px;background:#f3f5ff;box-shadow:4px 4px 0 var(--cob)}
+.pstep{display:flex;gap:10px;align-items:flex-start;margin:0;font-weight:600;font-size:15px}
+.pstep b{flex:none;width:28px;height:28px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center;font-size:14px}
+.pstep strong{background:var(--yel);padding:0 6px;border-radius:6px}
+.pgrid{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:center;margin:14px 0}
+.qr{background:#fff;border:3px solid #0a0a0a;border-radius:12px;padding:6px;line-height:0}
+.qr svg{width:100%;height:auto;display:block}
+.pinfo{display:grid;gap:4px;font-size:15px;min-width:0}
+.pl{font-size:13px;font-weight:700;color:#5a5f70;text-transform:uppercase;letter-spacing:.04em}
+.upi{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.upi b{font-size:17px;overflow-wrap:anywhere}
+.copy{min-height:36px;padding:0 12px;border-radius:10px;border:2.5px solid #0a0a0a;background:#fff;font:700 14px "Space Grotesk","SG fb",sans-serif;cursor:pointer;box-shadow:2px 2px 0 #0a0a0a}
+.copy:hover{background:var(--yel)}
+.upi-app{margin-top:10px;display:none;justify-content:center}
+.pnote2{color:#5a5f70;font-size:13px;margin-top:6px}
+.hint{color:#5a5f70;font-size:13px}
+@media(pointer:coarse){.upi-app{display:inline-flex}}
+@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}.qr{width:min(220px,70%);margin:0 auto}}
 /* intro (pure CSS so it starts on the very first frame) */
 @keyframes chIn{from{transform:translateY(118%) rotateX(-80deg)}}
 @keyframes upIn{from{translate:0 30px;opacity:0}}
@@ -533,7 +552,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <p class="cd-t">Time left before the new rules start</p>
       <div class="cd-row"><div><b data-cd="d">--</b><span>days</span></div><div><b data-cd="h">--</b><span>hours</span></div><div><b data-cd="m">--</b><span>minutes</span></div><div><b data-cd="s">--</b><span>seconds</span></div></div>
     </div>
-    <div class="acts rv" style="margin-top:34px"><a class="btn btn-p mag" href="#courses">Enroll before it's late</a><a class="btn btn-o mag" href="#lead" data-lead="30-day monetization plan (₹999)">Start the 30-day plan · ₹999</a></div>
+    <div class="acts rv" style="margin-top:34px"><a class="btn btn-p mag" href="#courses">Enroll before it's late</a><a class="btn btn-o mag" href="#lead" data-pay="plan">Start the 30-day plan · ₹999</a></div>
     <p class="note rv">Channels already in the YouTube Partner Program keep their status. Source: <a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/" target="_blank" rel="noopener">YouTube Official Blog</a>.</p>
   </div>
 </section>
@@ -549,35 +568,35 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
         <h3>1:1 Mentorship</h3><p class="sub">Personal help on your channel.</p>
-        <div class="price-l"><b>₹<span data-n="499">499</span></b><span>45-min 1:1 call</span></div>
+        <div class="price-l"><b>₹<span data-n="249">249</span></b><span>1-hour 1:1 call</span></div>
         <ul class="ul"><li>Create your channel with me</li><li>Review your channel</li><li>Personal guidance on what's next</li></ul>
-        <div class="btns"><a class="btn btn-o" href="#mentor">View details</a><a class="btn btn-p" href="#lead" data-lead="1:1 mentorship (₹499)">Book now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#mentor">View details</a><a class="btn btn-p" href="#lead" data-pay="mentor">Book now</a></div>
       </article>
       <article class="card pop">
         <span class="badge">Most popular</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></div>
         <h3>30-day plan to monetize your channel</h3><p class="sub">The full beginner guide, step by step.</p>
-        <div class="price-l"><b>₹<span data-n="999">999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+        <div class="price-l"><b>₹<span data-n="999">999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 year access</span>
         <ul class="ul"><li>Create your YouTube channel</li><li>Record, edit & upload videos</li><li>Thumbnail editing</li><li><b>My secret: how I monetized using live streams</b></li><li>Full monetization guide</li><li><b>1:1 doubt clearing</b></li></ul>
-        <div class="btns"><a class="btn btn-o" href="#monetize">View details</a><a class="btn btn-p" href="#lead" data-lead="30-day monetization plan (₹999)">Enroll now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#monetize">View details</a><a class="btn btn-p" href="#lead" data-pay="plan">Enroll now</a></div>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
-        <span class="lvl">Advanced</span><h3>Pro thumbnail course using AI</h3><p class="sub">Pro-level thumbnails — for your channel or to earn as a designer.</p>
-        <div class="price-l"><b>₹<span data-n="1999">1999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+        <span class="lvl soon">Coming soon</span><h3>Pro thumbnail course using AI</h3><p class="sub">Pro-level thumbnails — for your channel or to earn as a designer.</p>
+        <div class="price-l"><b>₹<span data-n="1999">1999</span></b><span>at launch</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Launching soon</span>
         <ul class="ul"><li>Thumbnail psychology & CTR</li><li>AI scenes & backgrounds</li><li>Cutouts, text & colour grade</li><li>Earn by designing for clients</li><li><b>1:1 doubt clearing</b></li></ul>
-        <div class="btns"><a class="btn btn-o" href="#ai">View details</a><a class="btn btn-p" href="#lead" data-lead="Pro AI thumbnail course (₹1999)">Enroll now</a></div>
+        <div class="btns"><a class="btn btn-o" href="#ai">View details</a><a class="btn btn-p" href="#lead" data-lead="Pro AI thumbnail course (coming soon)">Notify me</a></div>
       </article>
     </div>
     <div class="bundle rv" id="bundle">
-      <span class="badge">Best value</span>
+      <span class="badge">Coming soon</span>
       <div class="b-main">
         <h3>Course bundle: both courses</h3>
         <p>30-day monetization plan <b>+</b> Pro AI thumbnail course <b>+</b> 1:1 doubt clearing</p>
-        <span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>
+        <span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opens with the AI course</span>
       </div>
       <div class="b-price"><s>₹2998</s><b>₹<span data-n="2499">2499</span></b><span class="save">Save ₹499</span></div>
-      <a class="btn btn-p mag" href="#lead" data-lead="Course bundle (₹2499)">Get the bundle</a>
+      <a class="btn btn-p mag" href="#lead" data-lead="Course bundle (coming soon)">Notify me</a>
     </div>
     <div class="svc rv"><p>Want thumbnails done for you?<span>Shorts ₹199 · 1 thumbnail ₹399 · 2 for ₹749 · 3 for ₹999</span></p><a class="btn btn-o mag" href="#pricing">See thumbnail pricing</a></div>
   </div>
@@ -591,9 +610,9 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <div class="hd"><h2 class="rh">Your <span class="gt">30-day plan</span> to get monetized</h2></div>
       <p class="lead rv">A step-by-step full guide for beginners — from creating your channel to recording, editing, uploading and designing thumbnails that get clicks.</p>
       <div class="cprice rv"><b class="gt">₹<span data-n="999">999</span></b><span>only · one-time</span></div>
-      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>Full course access for 90 days from the day you join.</p>
+      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 year access</span>Full course access for 1 year from the day your payment is approved.</p>
       <p class="fine rv">Monetization depends on meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days). From Feb 1, 2027 this doubles to 8,000 watch hours (or 20M Shorts views) — so the earlier you start, the better.</p>
-      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-lead="30-day monetization plan (₹999)">Enroll now</a><a class="btn btn-o mag" href="#reviews">See student results</a></div>
+      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-pay="plan">Enroll now</a><a class="btn btn-o mag" href="#reviews">See student results</a></div>
     </div>
     <ol class="tl" id="tl"><span class="fill" id="tlFill" aria-hidden="true"></span>
       <li><span class="d">Day 1</span><div><b>Create your YouTube channel</b><span>Set up the channel, name, logo, banner and description the right way.</span></div></li>
@@ -620,12 +639,12 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
   <div class="ai-orb" aria-hidden="true"></div>
   <div class="wrap detail" style="position:relative">
     <div>
-      <span class="kick">Course · Advanced</span>
+      <span class="kick">Course · Coming soon</span>
       <div class="hd"><h2 class="rh">Pro thumbnail course using <span class="gt">AI</span></h2></div>
       <p class="lead rv">Learn the exact workflow behind thumbnails that generated <span class="hl">30M+ views</span> — from idea to a finished, high-CTR design, using AI tools to build scenes and edit faster.</p>
-      <div class="cprice rv"><b class="gt">₹<span data-n="1999">1999</span></b><span>only · one-time</span></div>
-      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 days validity</span>Full course access for 90 days from the day you join.</p>
-      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-lead="Pro AI thumbnail course (₹1999)">Enroll now</a><a class="btn btn-o mag" href="#work">See my thumbnails</a></div>
+      <div class="cprice rv"><b class="gt">₹<span data-n="1999">1999</span></b><span>at launch · one-time</span></div>
+      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Coming soon</span>I'm recording this course now. Tap "Notify me" and you'll hear first when it opens.</p>
+      <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-lead="Pro AI thumbnail course (coming soon)">Notify me</a><a class="btn btn-o mag" href="#work">See my thumbnails</a></div>
     </div>
     <ol class="mods" id="mods">
       <li><div><b>Thumbnail psychology & CTR</b><span>What makes people click: faces, curiosity, contrast</span></div></li>
@@ -654,9 +673,9 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
     <div class="m-right">
       <div class="proof"><div><b data-n="30" data-s="M+">30M+</b><span>views</span></div><div><b data-n="44" data-s="K+">44K+</b><span>subscribers</span></div></div>
       <p class="pnote">generated through my thumbnails</p>
-      <div class="mprice"><span>₹</span><b data-n="499">499</b></div>
-      <p class="pnote">45-minute one-on-one call</p>
-      <a class="btn mag" href="#lead" data-lead="1:1 mentorship (₹499)">Book now</a>
+      <div class="mprice"><span>₹</span><b data-n="249">249</b></div>
+      <p class="pnote">1-hour one-on-one call</p>
+      <a class="btn mag" href="#lead" data-pay="mentor">Book now</a>
     </div>
   </div>
 </section>
@@ -776,16 +795,16 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
   <div class="wrap">
     <div class="hd"><h2 class="rh">Questions, <span class="gt">answered</span></h2></div>
     <div class="faq" id="faqList">
-      <details><summary>Which course should I start with?</summary><p class="ans">New to YouTube? Start with the 30-day monetization plan (₹999). Want pro-level thumbnails or to earn as a designer? Take the Pro AI thumbnail course (₹1999). Want both? The bundle is ₹2499 (save ₹499). Want personal feedback? Book a 45-minute 1:1 mentorship call (₹499).</p></details>
+      <details><summary>Which course should I start with?</summary><p class="ans">New to YouTube? Start with the 30-day monetization plan (₹999, 1 year access). Want personal help on your channel? Book a 1-hour 1:1 mentorship call (₹249). The Pro AI thumbnail course is coming soon — tap "Notify me" to hear first.</p></details>
       <details><summary>Will I definitely be monetized in 30 days?</summary><p class="ans">The course gives you a clear 30-day plan — I monetized my own channel in 30 days, and so did students like Noor Spectre and Ravi Sakaray. Your timeline depends on your effort, your content and meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days); from Feb 1, 2027, 8,000 watch hours (or 20M Shorts views).</p></details>
       <details><summary>What is changing on Feb 1, 2027?</summary><p class="ans">YouTube is doubling the requirements for new channels to join the Partner Program: 8,000 watch hours in 365 days (now 4,000) or 20M Shorts views in 90 days (now 10M), plus 1,000 subscribers. Channels already monetized keep their status — that's why it pays to start now.</p></details>
       <details><summary>Can I ask doubts during the course?</summary><p class="ans">Yes. Every course includes one-on-one doubt clearing — ask me your doubts and I'll clear them personally, so you never get stuck.</p></details>
-      <details><summary>How long can I access a course?</summary><p class="ans">Every course comes with 90 days validity — full access to all lessons for 90 days from the day you join.</p></details>
-      <details><summary>How do I join a course or book mentorship?</summary><p class="ans">Click "Enroll now" or "Book now", fill in the short form with your name, WhatsApp number and email, and press Send. I'll contact you with the joining details.</p></details>
+      <details><summary>How long can I access a course?</summary><p class="ans">The 30-day monetization plan comes with 1 year of access — every lesson, for 12 months from the day your payment is approved.</p></details>
+      <details><summary>How do I join a course or book mentorship?</summary><p class="ans">Click "Enroll now" or "Book now" and pay by UPI (scan the QR or pay to venkateshsakaray@ybl). In the same window, send your name, Gmail, WhatsApp number and the UPI transaction ID. I check the payment and unlock your access within 24 hours.</p></details>
       <details><summary>How do I order a thumbnail?</summary><p class="ans">Pick a pack in Thumbnail pricing, click "Order now" and fill in the short form. I'll contact you on WhatsApp to collect your video title, photos and deadline.</p></details>
       <details><summary>Can I ask for changes on thumbnails?</summary><p class="ans">Yes. Every thumbnail pack includes revisions so the final design matches your video.</p></details>
       <details><summary>Do you make YouTube Shorts thumbnails?</summary><p class="ans">Yes — vertical 1080×1920 Shorts covers are ₹199 each.</p></details>
-      <details><summary>How do I pay?</summary><p class="ans">Payment details are shared by email after you place your order or enroll.</p></details>
+      <details><summary>How do I pay?</summary><p class="ans">By UPI — PhonePe, Google Pay, Paytm or any UPI app. UPI ID: venkateshsakaray@ybl (Venkatesh Sakaray). For thumbnail orders I confirm your brief first, then share payment details.</p></details>
     </div>
   </div>
 </section>
@@ -814,20 +833,35 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
     <div id="leadBody">
       <span class="kick">Takes 20 seconds</span>
       <h3 id="leadTitle">Send me your details</h3>
-      <p class="lead-sub">I'll personally contact you on WhatsApp or email with the next steps.</p>
+      <p class="lead-sub" id="leadSub">I'll personally contact you on WhatsApp or email with the next steps.</p>
+      <div class="paybox" id="payBox" hidden>
+        <p class="pstep"><b>1</b><span>Pay <strong id="payAmt">₹999</strong> with PhonePe, Google Pay, Paytm or any UPI app</span></p>
+        <div class="pgrid">
+          <div class="qr" id="qrBox" data-q="feb79f6b4bfc15e53cc6906ea83cf794bb747365ff35dbaf79fffbaec123f4486107faaaaaaaafe00e6d1547009fe53f8834b86507677d59bedd72906a3688a87e650c69aa0b41b9dcdcaad0dd6f9a4ef56f37ee8f0b3f56e584a62d6933c4074c4c84d96effa7e42303062a26dbc41171fd36f885fd4c72d45d7452aa066a82abf1175b12fb16ffc41f8e8fd306f11dbe5a2794f51e4068c07df74771783c6446595cca6e80e1bb790d2042f6edaa80cf9d8016fb399bc9431fcde585bdfc829cf8853faaf3d691df0bc9b86bfcfff980571c472443fa41ab3b2b90510310a515baf2cfa1df8dd4a26a9721ee973ba433b304b5816b05ffe8c03c85ec0" role="img" aria-label="UPI QR code for venkateshsakaray@ybl"></div>
+          <div class="pinfo">
+            <span class="pl">UPI ID</span>
+            <div class="upi"><b id="upiId">venkateshsakaray@ybl</b><button class="copy" type="button" id="upiCopy">Copy</button></div>
+            <span class="pl">Name</span><b>Venkatesh Sakaray</b>
+            <a class="btn btn-p upi-app" id="payApp" href="#">Pay through UPI app</a>
+            <small class="pnote2">Scan the QR, or pay to the UPI ID. Enter the amount exactly.</small>
+          </div>
+        </div>
+        <p class="pstep"><b>2</b><span>After paying, send your details and the transaction ID below. I'll verify and unlock your access within 24 hours.</span></p>
+      </div>
       <form name="lead" id="leadForm" method="POST" novalidate>
                 <p class="hp" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="f"><label for="fName">Your name *</label><input id="fName" name="name" autocomplete="name" required aria-describedby="eName"><small class="err" id="eName"></small></div>
         <div class="f2">
           <div class="f"><label for="fPhone">WhatsApp number *</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" required aria-describedby="ePhone"><small class="err" id="ePhone"></small></div>
-          <div class="f"><label for="fEmail">Email *</label><input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@gmail.com" required aria-describedby="eEmail"><small class="err" id="eEmail"></small></div>
+          <div class="f"><label for="fEmail" id="lEmail">Email *</label><input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@gmail.com" required aria-describedby="eEmail"><small class="err" id="eEmail"></small></div>
         </div>
-        <div class="f"><label for="fInt">I'm interested in *</label>
+        <div class="f" id="utrF" hidden><label for="fUtr">UPI transaction ID (UTR) *</label><input id="fUtr" name="utr" autocomplete="off" placeholder="12-digit number from your payment app" aria-describedby="eUtr"><small class="hint">Find it in your UPI app under payment history → this payment.</small><small class="err" id="eUtr"></small></div>
+        <div class="f" id="intF"><label for="fInt">I'm interested in *</label>
           <select id="fInt" name="interest" required>
             <option>30-day monetization plan (₹999)</option>
-            <option>Pro AI thumbnail course (₹1999)</option>
-            <option>Course bundle (₹2499)</option>
-            <option>1:1 mentorship (₹499)</option>
+            <option>1:1 mentorship – 1 hour (₹249)</option>
+            <option>Pro AI thumbnail course (coming soon)</option>
+            <option>Course bundle (coming soon)</option>
             <option>Shorts thumbnail (₹199)</option>
             <option>1 thumbnail (₹399)</option>
             <option>2 thumbnails (₹749)</option>
@@ -874,10 +908,10 @@ const gmail=(su,body)=>`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&s
 const ask=(what)=>`Hi Venkatesh,\n\nI want to join: ${what}\n\nName:\nPhone / WhatsApp:\nMy channel link (if I have one):\n\nThanks!`;
 const BRIEF='Hi Venkatesh,\n\nVideo title:\nChannel link:\nDeadline:\n\nI will attach my photos.\n\nThanks!';
 const MAIL={
-  monetize:gmail('Enroll: 30-Day Plan to Monetize Your Channel (₹999)',ask('30-day plan to monetize your YouTube channel (₹999, 90 days validity)')),
-  bundle:gmail('Enroll: Course Bundle — 30-Day Monetization Plan + Pro AI Thumbnail Course (₹2499)',ask('Course bundle: 30-day monetization plan + Pro AI thumbnail course (₹2499, 90 days validity)')),
-  ai:gmail('Enroll: Pro Thumbnail Course Using AI (₹1999)',ask('Pro thumbnail course using AI (₹1999, 90 days validity)')),
-  mentor:gmail('Book: 1:1 Mentorship — 45 min (₹499)',ask('1:1 mentorship, 45-minute call (₹499)')+'\nWhat I need help with:'),
+  monetize:gmail('Enroll: 30-Day Plan to Monetize Your Channel (₹999)',ask('30-day plan to monetize your YouTube channel (₹999, 1 year access)')),
+  bundle:gmail('Notify me: Course Bundle (coming soon)',ask('Course bundle (coming soon) — please notify me')),
+  ai:gmail('Notify me: Pro Thumbnail Course Using AI (coming soon)',ask('Pro thumbnail course using AI (coming soon) — please notify me')),
+  mentor:gmail('Book: 1:1 Mentorship — 1 hour (₹249)',ask('1:1 mentorship, 1-hour call (₹249)')+'\nWhat I need help with:'),
   general:gmail('Hello Venkatesh','Hi Venkatesh,\n\n')
 };
 
@@ -933,7 +967,7 @@ const sh=[...W].sort(()=>Math.random()-.5);
 $('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img data-src="img/${w[0]}-s.webp" alt="" loading="eager" fetchpriority="low" decoding="async" width="640" height="360">`).join('');return `<div class="row"><div class="set">${imgs}</div><div class="set">${imgs}</div></div>`}).join('');
 const wallImgs=()=>$$('#wall img').forEach(i=>{if(!i.src){i.src=i.dataset.src;if(i.decode)i.decode().catch(()=>{})}});
 if(document.readyState==='complete')setTimeout(wallImgs,0);else addEventListener('load',()=>setTimeout(wallImgs,0));
-const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','Bundle ₹2499','1:1 mentorship ₹499','Pro AI thumbnail course','High-CTR thumbnails'];
+const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','1 year access','1:1 mentorship ₹249','AI thumbnail course · coming soon','High-CTR thumbnails'];
 const kt=kw.map(w=>`<span>${w}</span>`).join('');$('#k1').innerHTML=kt+kt;$('#k2').innerHTML=kt+kt;
 const tile=(i,big)=>`<button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0],!big)}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><br>${esc(W[i][1])}</span></button>`;
 $('#stack').innerHTML=W.map((w,i)=>w[3]?i:-1).filter(i=>i>=0).map((i,n)=>`<div class="sc" style="--k:${n}"><button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0])}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><b>${esc(W[i][1])}</b></span></button></div>`).join('');
@@ -1026,11 +1060,21 @@ tick();
 const LM=$('#leadM'),LF=$('#leadForm');let lOpener=null;
 const LOCALFILE=location.protocol==='file:';
 const PREVIEW=LOCALFILE||/claude|claudeusercontent/.test(location.hostname);
-const openLead=(interest)=>{lOpener=document.activeElement;if(interest){const o=[...$('#fInt').options].find(o=>o.value===interest||o.text===interest);if(o)$('#fInt').value=o.value}
+const UPI='venkateshsakaray@ybl';
+const PAY={plan:{name:'30-day monetization plan',opt:'30-day monetization plan (₹999)',amt:999,title:'Enroll: 30-day plan',sub:'₹999 · 1 year access · lessons + 1:1 doubt clearing'},
+  mentor:{name:'1:1 mentorship – 1 hour',opt:'1:1 mentorship – 1 hour (₹249)',amt:249,title:'Book 1:1 mentorship',sub:'₹249 · 1-hour one-on-one call on your channel'}};
+let payMode=null;
+const drawQr=()=>{const b=$('#qrBox');if(b.firstChild)return;const h=b.dataset.q,n=45;let bits='';for(const c of h)bits+=parseInt(c,16).toString(2).padStart(4,'0');let d='';for(let y=0;y<n;y++){let x=0;while(x<n){if(bits[y*n+x]==='1'){const s=x;while(x<n&&bits[y*n+x]==='1')x++;d+=`M${s} ${y}h${x-s}v1h-${x-s}z`}else x++}}b.innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 ${n+6} ${n+6}" shape-rendering="crispEdges" aria-hidden="true"><rect x="-3" y="-3" width="${n+6}" height="${n+6}" fill="#fff"/><path fill="#0a0a0a" d="${d}"/></svg>`};
+const setPay=k=>{payMode=k?PAY[k]:null;const p=payMode;$('#payBox').hidden=!p;$('#utrF').hidden=!p;$('#intF').hidden=!!p;$('#fUtr').required=!!p;
+  $('#leadTitle').textContent=p?p.title:'Send me your details';$('#leadSub').textContent=p?p.sub:'I\'ll personally contact you on WhatsApp or email with the next steps.';
+  $('#lEmail').textContent=p?'Gmail ID * (access is given on this)':'Email *';LF.querySelector('.send span').textContent=p?'Submit payment details':'Send my details';
+  if(p){drawQr();$('#payAmt').textContent='₹'+p.amt;$('#payApp').href='upi://pay?pa='+UPI+'&pn=Venkatesh%20Sakaray&am='+p.amt+'.00&cu=INR&tn='+encodeURIComponent(p.name);$('#payApp').textContent='Pay ₹'+p.amt+' through UPI app';$('#fInt').value=p.opt}};
+$('#upiCopy').addEventListener('click',async()=>{const b=$('#upiCopy');try{await navigator.clipboard.writeText(UPI);b.textContent='Copied ✓'}catch(_){const r=document.createRange();r.selectNodeContents($('#upiId'));const sl=getSelection();sl.removeAllRanges();sl.addRange(r);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',2000)});
+const openLead=(interest,pay)=>{lOpener=document.activeElement;setPay(pay||null);if(interest&&!pay){const o=[...$('#fInt').options].find(o=>o.value===interest||o.text===interest);if(o)$('#fInt').value=o.value}
   $('#leadBody').hidden=false;$('#leadDone').hidden=true;LM.hidden=false;document.body.classList.add('lock');lenis&&lenis.stop();
-  requestAnimationFrame(()=>{LM.classList.add('open');$('#fName').focus()})};
+  requestAnimationFrame(()=>{LM.classList.add('open');(payMode?$('#leadBody'):$('#fName')).focus&&(payMode?LM.querySelector('.lead-card').scrollTo(0,0):$('#fName').focus())})};
 const closeLead=()=>{LM.classList.remove('open');setTimeout(()=>{LM.hidden=true},250);document.body.classList.remove('lock');lenis&&lenis.start();lOpener&&lOpener.focus&&lOpener.focus()};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-lead]');if(!t)return;e.preventDefault();openLead(t.dataset.lead)});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lead],[data-pay]');if(!t)return;e.preventDefault();t.dataset.pay?openLead(null,t.dataset.pay):openLead(t.dataset.lead)});
 LM.querySelector('.lead-x').onclick=closeLead;$('#doneClose').onclick=closeLead;
 LM.addEventListener('click',e=>{if(e.target===LM)closeLead()});
 LM.addEventListener('keydown',e=>{if(e.key==='Escape')closeLead();if(e.key!=='Tab')return;const f=[...LM.querySelectorAll('button,input:not([type=hidden]):not([name=bot-field]),select,textarea')].filter(x=>x.offsetParent);const i=f.indexOf(document.activeElement);
@@ -1046,6 +1090,7 @@ Object.keys(checks).forEach(id=>{const el=$('#'+id);el.addEventListener('blur',(
 LF.addEventListener('submit',async e=>{e.preventDefault();$('#fErr').textContent='';
   let first=null;Object.keys(checks).forEach(id=>{const r=checks[id]($('#'+id).value);showErr(id,r);if(r!==true&&!first)first=$('#'+id)});
   const ok=$('#fOk').checked;$('#eOk').textContent=ok?'':'Please tick this box so I can contact you.';if(!ok&&!first)first=$('#fOk');
+  if(payMode){const u=$('#fUtr').value.replace(/\s/g,'');const ok2=/^[A-Za-z0-9]{10,35}$/.test(u);$('#eUtr').textContent=ok2?'':'Enter the UPI transaction ID (UTR) from your payment app.';$('#fUtr').setAttribute('aria-invalid',ok2?'false':'true');if(!ok2&&!first)first=$('#fUtr')}
   if(first){first.focus();return}
   const btn=LF.querySelector('.send');btn.disabled=true;btn.classList.add('busy');btn.querySelector('span').textContent='Sending…';
   const nm=$('#fName').value.trim().split(' ')[0];
@@ -1054,13 +1099,14 @@ LF.addEventListener('submit',async e=>{e.preventDefault();$('#fErr').textContent
   try{
     if(PREVIEW){await new Promise(r=>setTimeout(r,700));$('#doneTxt').textContent=LOCALFILE?'You opened the site from your computer, so nothing was sent. The form works once the site is live on GitHub Pages.':'This is the preview copy, so nothing was sent. Once the site is live on GitHub Pages, details sent here reach your email instantly.';done();}
     else{const fd=new FormData(LF);if(fd.get('bot-field'))throw new Error('bot');
-      const data={_subject:'New lead: '+fd.get('interest')+' — '+fd.get('name'),_template:'table',_captcha:'false',
+      const pm=payMode;const data={_subject:pm?'💰 PAYMENT ₹'+pm.amt+' — '+pm.name+' — '+fd.get('name')+' — UTR '+(fd.get('utr')||'').replace(/\s/g,''):'New lead: '+fd.get('interest')+' — '+fd.get('name'),_template:'table',_captcha:'false',
+        Type:pm?'PAYMENT — verify in PhonePe, then give access':'Enquiry',Amount:pm?'₹'+pm.amt:'-','UPI transaction ID':pm?(fd.get('utr')||'').replace(/\s/g,''):'-',
         Name:fd.get('name'),WhatsApp:fd.get('phone'),Email:fd.get('email'),'Interested in':fd.get('interest'),Channel:fd.get('channel')||'-',Message:fd.get('message')||'-',Consent:fd.get('consent')?'Yes':'No',Page:location.href,'Sent at':new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})};
       const res=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
       const js=await res.json().catch(()=>({}));
-      if(!res.ok||String(js.success)!=='true'){const er=new Error(js.message||res.status);er.status=res.status;throw er}$('#doneTxt').textContent='Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
+      if(!res.ok||String(js.success)!=='true'){const er=new Error(js.message||res.status);er.status=res.status;throw er}$('#doneTxt').textContent=pm?'Payment details received. I\'ll verify your payment and send your access on Gmail/WhatsApp within 24 hours.':'Your details reached me. I\'ll contact you on WhatsApp or email soon.';done();}
   }catch(err){console.warn('Lead form error',err);$('#fErr').textContent='Sorry, that didn\'t send. Please check your internet and try again, or message me on Instagram @venkatesh_sakaray.'}
-  finally{btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent='Send my details'}
+  finally{btn.disabled=false;btn.classList.remove('busy');btn.querySelector('span').textContent=payMode?'Submit payment details':'Send my details'}
 });
 
 // ---------- boot ----------
