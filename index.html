@@ -460,6 +460,24 @@ footer .soc a{width:42px;height:42px;box-shadow:3px 3px 0 var(--cob)}
 .hint{color:#5a5f70;font-size:13px}
 @media(pointer:coarse){.upi-app{display:inline-flex}}
 @media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}.qr{width:min(220px,70%);margin:0 auto}}
+.spots{display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;background:#ff2d2d;color:#fff;font:700 13px "Space Grotesk","SG fb",sans-serif;border:2.5px solid #0a0a0a;border-radius:999px;padding:3px 12px;box-shadow:2px 2px 0 #0a0a0a;width:max-content;max-width:100%}
+.spots[hidden],[data-plan-was][hidden]{display:none!important}
+[data-plan-was] s{opacity:.7;margin-right:4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px;margin-top:30px}
+.chc{position:relative;background:#fff;color:#0a0a0a;border:3px solid #0a0a0a;border-radius:18px;padding:22px 16px 18px;box-shadow:6px 6px 0 #0a0a0a;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .2s,box-shadow .2s}
+.chc:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #0a0a0a}
+.chc.me{background:var(--yel)}
+.chc.mon .tg{background:#16a34a}
+.chc .av{width:88px;height:88px;border-radius:50%;border:3px solid #0a0a0a;object-fit:cover;background:#dfe4ff;color:transparent;font-size:0}
+.chc .tg{position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-3deg);background:#0a0a0a;color:#fff;font:700 12px "Space Grotesk","SG fb",sans-serif;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.chc h3{margin:6px 0 0;font:400 18px/1.2 "Archivo Black","AB fb",Impact,sans-serif}
+.chc .hdl{font-size:14px;color:#3b3f4f;overflow-wrap:anywhere}
+.chc .st{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin:6px 0 4px}
+.chc .st span{background:#eef1ff;border:2px solid #0a0a0a;border-radius:10px;padding:6px 4px;font-size:12px;line-height:1.25}
+.chc.me .st span{background:#fff}
+.chc .st b{display:block;font:400 15px "Archivo Black","AB fb",Impact,sans-serif;white-space:nowrap}
+.chc a.btn{margin-top:auto;min-height:44px;font-size:14px;padding:0 16px}
+.chs-note{font-size:14px;opacity:.8;margin-top:18px}
 /* intro (pure CSS so it starts on the very first frame) */
 @keyframes chIn{from{transform:translateY(118%) rotateX(-80deg)}}
 @keyframes upIn{from{translate:0 30px;opacity:0}}
@@ -552,7 +570,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <p class="cd-t">Time left before the new rules start</p>
       <div class="cd-row"><div><b data-cd="d">--</b><span>days</span></div><div><b data-cd="h">--</b><span>hours</span></div><div><b data-cd="m">--</b><span>minutes</span></div><div><b data-cd="s">--</b><span>seconds</span></div></div>
     </div>
-    <div class="acts rv" style="margin-top:34px"><a class="btn btn-p mag" href="#courses">Enroll before it's late</a><a class="btn btn-o mag" href="#lead" data-pay="plan">Start the 30-day plan · ₹999</a></div>
+    <div class="acts rv" style="margin-top:34px"><a class="btn btn-p mag" href="#courses">Enroll before it's late</a><a class="btn btn-o mag" href="#lead" data-pay="plan">Start the 30-day plan · ₹<span data-plan-txt>99</span></a></div>
     <p class="note rv">Channels already in the YouTube Partner Program keep their status. Source: <a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/" target="_blank" rel="noopener">YouTube Official Blog</a>.</p>
   </div>
 </section>
@@ -576,7 +594,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
         <span class="badge">Most popular</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></div>
         <h3>30-day plan to monetize your channel</h3><p class="sub">The full beginner guide, step by step.</p>
-        <div class="price-l"><b>₹<span data-n="999">999</span></b><span>one-time</span></div><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 year access</span>
+        <div class="price-l"><b>₹<span data-n="99" data-plan-price>99</span></b><span data-plan-was><s>₹499</s> launch offer</span></div><span class="spots" data-spots>Only 5 spots at ₹99</span><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 years access</span>
         <ul class="ul"><li>Create your YouTube channel</li><li>Record, edit & upload videos</li><li>Thumbnail editing</li><li><b>My secret: how I monetized using live streams</b></li><li>Full monetization guide</li><li><b>1:1 doubt clearing</b></li></ul>
         <div class="btns"><a class="btn btn-o" href="#monetize">View details</a><a class="btn btn-p" href="#lead" data-pay="plan">Enroll now</a></div>
       </article>
@@ -595,7 +613,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
         <p>30-day monetization plan <b>+</b> Pro AI thumbnail course <b>+</b> 1:1 doubt clearing</p>
         <span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opens with the AI course</span>
       </div>
-      <div class="b-price"><s>₹2998</s><b>₹<span data-n="2499">2499</span></b><span class="save">Save ₹499</span></div>
+      <div class="b-price"><s>₹2498</s><b>₹<span data-n="2199">2199</span></b><span class="save">Save ₹299</span></div>
       <a class="btn btn-p mag" href="#lead" data-lead="Course bundle (coming soon)">Notify me</a>
     </div>
     <div class="svc rv"><p>Want thumbnails done for you?<span>Shorts ₹199 · 1 thumbnail ₹399 · 2 for ₹749 · 3 for ₹999</span></p><a class="btn btn-o mag" href="#pricing">See thumbnail pricing</a></div>
@@ -609,8 +627,8 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
       <span class="kick">Course · Beginner friendly</span>
       <div class="hd"><h2 class="rh">Your <span class="gt">30-day plan</span> to get monetized</h2></div>
       <p class="lead rv">A step-by-step full guide for beginners — from creating your channel to recording, editing, uploading and designing thumbnails that get clicks.</p>
-      <div class="cprice rv"><b class="gt">₹<span data-n="999">999</span></b><span>only · one-time</span></div>
-      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 year access</span>Full course access for 1 year from the day your payment is approved.</p>
+      <div class="cprice rv"><b class="gt">₹<span data-n="99" data-plan-price>99</span></b><span data-plan-was><s>₹499</s> launch offer · first 5 students</span></div><p class="spots rv" data-spots>Only 5 spots at ₹99</p>
+      <p class="vline rv"><span class="valid"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 years access</span>Full course access for 2 years from the day your payment is approved.</p>
       <p class="fine rv">Monetization depends on meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days). From Feb 1, 2027 this doubles to 8,000 watch hours (or 20M Shorts views) — so the earlier you start, the better.</p>
       <div class="acts rv"><a class="btn btn-p mag" href="#lead" data-pay="plan">Enroll now</a><a class="btn btn-o mag" href="#reviews">See student results</a></div>
     </div>
@@ -632,6 +650,28 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
     <p class="lead rv">Real channels, real results. Click any channel to see it on YouTube.</p>
     <div class="revs" id="revs"></div>
     <p class="note rv">Reviews shared by students. Results depend on each creator's effort and content.</p>
+  </div>
+</section>
+
+<!-- ===== CHANNELS TAUGHT ===== -->
+<section class="band" id="channels">
+  <div class="wrap">
+    <span class="kick">Real channels · real numbers</span>
+    <div class="hd"><h2 class="rh">Channels I taught with <span class="gt">this course</span></h2></div>
+    <p class="lead rv">I tested the 30-day plan on my own channel first. Then I taught the same steps to these 9 creators — together they have <span class="hl">45M+ views</span>.</p>
+    <div class="chs">
+      <article class="chc rv me"><span class="tg">My channel</span><img class="av" src="https://yt3.googleusercontent.com/vzW0YM1zYAFNhI0ConZSTKekdE4F9zZqWSptNoN5pEeY7XOgTdgmNNpy11hF33_eK6D9rA3BODY=s176-c-k-c0x00ffffff-no-rj" alt="Venkatesh Sakaray channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Venkatesh Sakaray</h3><span class="hdl">@VenkateshSakaray</span><div class="st"><span><b>2.33K</b>subscribers</span><span><b>908K</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/channel/UCsAoIv3kP5f6Yy63s4Tifwg?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv mon"><span class="tg">Student · Monetized</span><img class="av" src="https://yt3.googleusercontent.com/u9bMIBxTAqWEvJ3yfMMuAaauEnspWxNf73r4WzkRJr6TBGUUuu1FzjOz2S_U4m7NVdlUGhWEnw=s176-c-k-c0x00ffffff-no-rj" alt="Noor Spectre channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Noor Spectre</h3><span class="hdl">@NoorSpectre</span><div class="st"><span><b>24.6K</b>subscribers</span><span><b>25.5M</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@NoorSpectre?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv mon"><span class="tg">Student · Monetized</span><img class="av" src="https://yt3.googleusercontent.com/Z46amc5wHHY65N8Syob6WJJGjYZDIzzBYxbClZxbt8eILoG-nT5t_G93c-JFLoQqOure8Jje-g=s176-c-k-c0x00ffffff-no-rj" alt="Its Vinay Verse channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Its Vinay Verse</h3><span class="hdl">@ItsVinayVerse</span><div class="st"><span><b>12.3K</b>subscribers</span><span><b>4.53M</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@ItsVinayVerse?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/8C9E-T6qkVZI4nJBTAPM7Rl_gDYDGHyB___Irz_xN2kzlfEOA3UMaUBKJVrNfBOKi0c6Av74qGM=s176-c-k-c0x00ffffff-no-rj" alt="Khalandar OP channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Khalandar OP</h3><span class="hdl">@KhalandarOP</span><div class="st"><span><b>6.83K</b>subscribers</span><span><b>576K</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@KhalandarOP?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv mon"><span class="tg">Student · Monetized</span><img class="av" src="https://yt3.googleusercontent.com/JGq9Nhlw27aeCVJaSSVt6HibIz-a2F1iRRwprtu-RUyeKyCUPXZ-qORTft_gFuTtRk8Br7Xu=s176-c-k-c0x00ffffff-no-rj" alt="Ravi Sakaray channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Ravi Sakaray</h3><span class="hdl">@RaviSakaray</span><div class="st"><span><b>3.75K</b>subscribers</span><span><b>11.3M</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@RaviSakaray?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/N7D1ixY1W0He56nH8HuwUFDfSzaoT-fgJv4ArAGbxhMO4MVqzGNDeB8MDBxR280AOzgBdz-QgA=s176-c-k-c0x00ffffff-no-rj" alt="Benzeer Official channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Benzeer Official</h3><span class="hdl">@BenzeerOfficial</span><div class="st"><span><b>1.56K</b>subscribers</span><span><b>423K</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@BenzeerOfficial?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/CeWStLqLdbid-iZ2raGI6Vvunx2gxneOHfy9tWuOPsLOBtYKWiD851pALQfc4SLCAZMMomEcJpc=s176-c-k-c0x00ffffff-no-rj" alt="Be the Boss Telugu channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Be the Boss Telugu</h3><span class="hdl">@bethebossteluguofficial</span><div class="st"><span><b>1.29K</b>subscribers</span><span><b>2.01M</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@bethebossteluguofficial?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/2guVOqF1mQGLQX72uwhfQ6lOvD-pB6NKt_sTBTXR2fGWwKfWvJuJYD02idZrdnxmLgDbWVOP=s176-c-k-c0x00ffffff-no-rj" alt="Vinith Vault channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Vinith Vault</h3><span class="hdl">@VinithVault</span><div class="st"><span><b>1.02K</b>subscribers</span><span><b>1.01M</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@VinithVault?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/YNKproZqQvKoWMl2ff08PepBl48wKompooCxaZrZ-npDCK8-HuPs6YJV8zrUCPMlNiEbATmBbA=s176-c-k-c0x00ffffff-no-rj" alt="ThrottleAndLens channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>ThrottleAndLens</h3><span class="hdl">@ThrottleAndLens</span><div class="st"><span><b>109</b>subscribers</span><span><b>33.6K</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@ThrottleAndLens?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+      <article class="chc rv"><span class="tg">Student</span><img class="av" src="https://yt3.googleusercontent.com/oEwrmfeQe9RMK439wpfZRtQK594P8xvEOFo-UX6AXVww-Byq2PYdFgWouDJgJWQsjZJB4jmBdQ=s176-c-k-c0x00ffffff-no-rj" alt="Nihar Sakaray channel logo" width="88" height="88" loading="lazy" referrerpolicy="no-referrer"><h3>Nihar Sakaray</h3><span class="hdl">@NiharSakaray</span><div class="st"><span><b>87</b>subscribers</span><span><b>47.2K</b>views</span></div><a class="btn btn-o" href="https://www.youtube.com/@NiharSakaray?sub_confirmation=1" target="_blank" rel="noopener">Visit channel</a></article>
+    </div>
+    <p class="chs-note rv">Subscriber and view counts from YouTube, December 2026.</p>
   </div>
 </section>
 
@@ -688,8 +728,8 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
     <div class="facts">
       <div class="fact hi"><b class="gt" data-n="30" data-s="M+">30M+</b><span>Views generated through my thumbnails</span></div>
       <div class="fact hi"><b class="gt" data-n="44" data-s="K+">44K+</b><span>Subscribers gained through my thumbnails</span></div>
-      <div class="fact"><b data-n="33" id="tcount">33</b><span>Thumbnails in this portfolio</span></div>
-      <div class="fact"><b data-n="6">6</b><span>Niches: food, auto, travel, challenges, series, tips</span></div>
+      <div class="fact"><b data-n="41" id="tcount">41</b><span>Thumbnails in this portfolio</span></div>
+      <div class="fact"><b data-n="7">7</b><span>Niches: food, auto, travel, challenges, exposés, series, tips</span></div>
     </div>
   </div>
 </section>
@@ -795,11 +835,11 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
   <div class="wrap">
     <div class="hd"><h2 class="rh">Questions, <span class="gt">answered</span></h2></div>
     <div class="faq" id="faqList">
-      <details><summary>Which course should I start with?</summary><p class="ans">New to YouTube? Start with the 30-day monetization plan (₹999, 1 year access). Want personal help on your channel? Book a 1-hour 1:1 mentorship call (₹249). The Pro AI thumbnail course is coming soon — tap "Notify me" to hear first.</p></details>
+      <details><summary>Which course should I start with?</summary><p class="ans">New to YouTube? Start with the 30-day monetization plan (launch offer ₹99 for the first 5 students, then ₹499 · 2 years access). Want personal help on your channel? Book a 1-hour 1:1 mentorship call (₹249). The Pro AI thumbnail course is coming soon — tap "Notify me" to hear first.</p></details>
       <details><summary>Will I definitely be monetized in 30 days?</summary><p class="ans">The course gives you a clear 30-day plan — I monetized my own channel in 30 days, and so did students like Noor Spectre and Ravi Sakaray. Your timeline depends on your effort, your content and meeting YouTube's requirements: today 1,000 subscribers plus 4,000 watch hours (or 10M Shorts views in 90 days); from Feb 1, 2027, 8,000 watch hours (or 20M Shorts views).</p></details>
       <details><summary>What is changing on Feb 1, 2027?</summary><p class="ans">YouTube is doubling the requirements for new channels to join the Partner Program: 8,000 watch hours in 365 days (now 4,000) or 20M Shorts views in 90 days (now 10M), plus 1,000 subscribers. Channels already monetized keep their status — that's why it pays to start now.</p></details>
       <details><summary>Can I ask doubts during the course?</summary><p class="ans">Yes. Every course includes one-on-one doubt clearing — ask me your doubts and I'll clear them personally, so you never get stuck.</p></details>
-      <details><summary>How long can I access a course?</summary><p class="ans">The 30-day monetization plan comes with 1 year of access — every lesson, for 12 months from the day your payment is approved.</p></details>
+      <details><summary>How long can I access a course?</summary><p class="ans">The 30-day monetization plan comes with 2 years of access — every lesson, for 24 months from the day your payment is approved.</p></details>
       <details><summary>How do I join a course or book mentorship?</summary><p class="ans">Click "Enroll now" or "Book now" and pay by UPI (scan the QR or pay to venkateshsakaray@ybl). In the same window, send your name, Gmail, WhatsApp number and the UPI transaction ID. I check the payment and unlock your access within 24 hours.</p></details>
       <details><summary>How do I order a thumbnail?</summary><p class="ans">Pick a pack in Thumbnail pricing, click "Order now" and pay by UPI (scan the QR or pay to venkateshsakaray@ybl). Then send your details and the UPI transaction ID in the same window. I'll confirm and message you on WhatsApp to collect your photos, video title and deadline.</p></details>
       <details><summary>Can I ask for changes on thumbnails?</summary><p class="ans">Yes. Every thumbnail pack includes revisions so the final design matches your video.</p></details>
@@ -858,7 +898,7 @@ nav{animation:navIn .6s cubic-bezier(.22,1,.36,1) .2s backwards}
         <div class="f" id="utrF" hidden><label for="fUtr">UPI transaction ID (UTR) *</label><input id="fUtr" name="utr" autocomplete="off" placeholder="12-digit number from your payment app" aria-describedby="eUtr"><small class="hint">Find it in your UPI app under payment history → this payment.</small><small class="err" id="eUtr"></small></div>
         <div class="f" id="intF"><label for="fInt">I'm interested in *</label>
           <select id="fInt" name="interest" required>
-            <option>30-day monetization plan (₹999)</option>
+            <option>30-day monetization plan</option>
             <option>1:1 mentorship – 1 hour (₹249)</option>
             <option>Pro AI thumbnail course (coming soon)</option>
             <option>Course bundle (coming soon)</option>
@@ -908,7 +948,7 @@ const gmail=(su,body)=>`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&s
 const ask=(what)=>`Hi Venkatesh,\n\nI want to join: ${what}\n\nName:\nPhone / WhatsApp:\nMy channel link (if I have one):\n\nThanks!`;
 const BRIEF='Hi Venkatesh,\n\nVideo title:\nChannel link:\nDeadline:\n\nI will attach my photos.\n\nThanks!';
 const MAIL={
-  monetize:gmail('Enroll: 30-Day Plan to Monetize Your Channel (₹999)',ask('30-day plan to monetize your YouTube channel (₹999, 1 year access)')),
+  monetize:gmail('Enroll: 30-Day Plan to Monetize Your Channel',ask('30-day plan to monetize your YouTube channel (2 years access)')),
   bundle:gmail('Notify me: Course Bundle (coming soon)',ask('Course bundle (coming soon) — please notify me')),
   ai:gmail('Notify me: Pro Thumbnail Course Using AI (coming soon)',ask('Pro thumbnail course using AI (coming soon) — please notify me')),
   mentor:gmail('Book: 1:1 Mentorship — 1 hour (₹249)',ask('1:1 mentorship, 1-hour call (₹249)')+'\nWhat I need help with:'),
@@ -954,6 +994,7 @@ $('#creviews').innerHTML=[cf].map(r=>`<article class="crev"><div class="shot mos
 
 // ---------- thumbnails ----------
 const W=[
+ ['24h-100-rupees','24 Hours With Only ₹100','Challenges',1],['20-rupee-scam','The ₹20 Water Bottle Scam','Exposés',1],['hour-24-station','Hour 24 — Night at the Station','Challenges'],['100-rich-vs-poor','₹100: Rich Life vs Poor Life','Challenges'],['100-street-food','What Can ₹100 Buy in Street Food?','Food'],['bisleri-real-vs-fake','Real vs Fake Bisleri','Exposés'],['train-water-scammer','Caught the Train Water Scammer','Exposés'],['mermaid-real','She\'s Real?! Mermaid Aquarium','Travel & vlogs'],
  ['student-vs-employee','Student vs Employee — BTM Layout','Challenges',1],['no-phone-24h','No Phone for 24 Hours','Challenges',1],['ai-interviews','AI Got Me Interviews?','Creator tips',1],['24h-1-room','24 Hours, 1 Room','Challenges',1],
  ['rameshwaram-top4','I Tried the Top 4 Food Items','Food'],['rameshwaram-90k','The 90,000 sq. ft. Temple Cafe','Food'],['paneer-pulao','Paneer Pulao Recipe','Food'],['biryani-4am','4 AM Biryani Hunt','Food'],['street-food','Street Food Walk','Food'],
  ['jupiter-110','TVS Jupiter 110 — Worth It?','Auto'],['meteor-350','Royal Enfield Meteor 350 Review','Auto'],['pulsar-150','Pulsar 150 Base Model Review','Auto'],['tata-punch','Tata Punch — Petrol AMT','Auto'],['glanza','Toyota Glanza Full Review','Auto'],['x47','Ultraviolette X47 — Future Is Here','Auto'],
@@ -967,7 +1008,7 @@ const sh=[...W].sort(()=>Math.random()-.5);
 $('#wall').innerHTML=[0,1,2].map(r=>{const imgs=sh.filter((_,i)=>i%3===r).map(w=>`<img data-src="img/${w[0]}-s.webp" alt="" loading="eager" fetchpriority="low" decoding="async" width="640" height="360">`).join('');return `<div class="row"><div class="set">${imgs}</div><div class="set">${imgs}</div></div>`}).join('');
 const wallImgs=()=>$$('#wall img').forEach(i=>{if(!i.src){i.src=i.dataset.src;if(i.decode)i.decode().catch(()=>{})}});
 if(document.readyState==='complete')setTimeout(wallImgs,0);else addEventListener('load',()=>setTimeout(wallImgs,0));
-const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','1 year access','1:1 mentorship ₹249','AI thumbnail course · coming soon','High-CTR thumbnails'];
+const kw=['New YouTube rules Feb 1 — enroll before it\'s late','30M+ views generated','44K+ subscribers','1:1 doubt clearing','30-day monetization plan','Launch offer ₹99 · first 5 students','2 years access','1:1 mentorship ₹249','AI thumbnail course · coming soon','High-CTR thumbnails'];
 const kt=kw.map(w=>`<span>${w}</span>`).join('');$('#k1').innerHTML=kt+kt;$('#k2').innerHTML=kt+kt;
 const tile=(i,big)=>`<button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0],!big)}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><br>${esc(W[i][1])}</span></button>`;
 $('#stack').innerHTML=W.map((w,i)=>w[3]?i:-1).filter(i=>i>=0).map((i,n)=>`<div class="sc" style="--k:${n}"><button class="tile" data-i="${i}" type="button"><img src="${src(W[i][0])}" alt="${esc(W[i][1])}" loading="lazy" decoding="async"><span class="glare"></span><span class="cap"><span class="tag">${esc(W[i][2])}</span><b>${esc(W[i][1])}</b></span></button></div>`).join('');
@@ -1061,12 +1102,25 @@ const LM=$('#leadM'),LF=$('#leadForm');let lOpener=null;
 const LOCALFILE=location.protocol==='file:';
 const PREVIEW=LOCALFILE||/claude|claudeusercontent/.test(location.hostname);
 const UPI='venkateshsakaray@ybl';
-const PAY={plan:{name:'30-day monetization plan',opt:'30-day monetization plan (₹999)',amt:999,title:'Enroll: 30-day plan',sub:'₹999 · 1 year access · lessons + 1:1 doubt clearing'},
+const PAY={plan:{name:'30-day monetization plan',opt:'30-day monetization plan',amt:99,title:'Enroll: 30-day plan',sub:'₹99 launch offer · 2 years access · lessons + 1:1 doubt clearing'},
   mentor:{name:'1:1 mentorship – 1 hour',opt:'1:1 mentorship – 1 hour (₹249)',amt:249,title:'Book 1:1 mentorship',sub:'₹249 · 1-hour one-on-one call on your channel'},
   shorts:{name:'Shorts thumbnail',opt:'Shorts thumbnail (₹199)',amt:199,title:'Order: Shorts thumbnail',sub:'₹199 · vertical 1080×1920 Shorts cover',thumb:1},
   t1:{name:'1 thumbnail',opt:'1 thumbnail (₹399)',amt:399,title:'Order: 1 thumbnail',sub:'₹399 · high-CTR 16:9 thumbnail, revisions included',thumb:1},
   t2:{name:'2 thumbnails',opt:'2 thumbnails (₹749)',amt:749,title:'Order: 2 thumbnails',sub:'₹749 · two high-CTR thumbnails, revisions included',thumb:1},
   t3:{name:'3 thumbnails',opt:'3 thumbnails (₹999)',amt:999,title:'Order: 3 thumbnails',sub:'₹999 · three thumbnails, priority delivery',thumb:1}};
+
+/* ---------- launch offer: ₹99 for the first 5 students, then ₹499 automatically ---------- */
+const OFFER={price:99,regular:499,limit:5};
+const GAS_URL='';            // approval system web-app URL (counts approved ₹99 sales)
+const SOLD_FALLBACK=0;       // used only until GAS_URL is set
+const applyOffer=sold=>{const left=Math.max(0,OFFER.limit-(+sold||0)),on=left>0,p=on?OFFER.price:OFFER.regular;
+  $$('[data-plan-price]').forEach(e=>{e.dataset.n=p;e.textContent=p});
+  $$('[data-plan-txt]').forEach(e=>e.textContent=p);
+  $$('[data-plan-was]').forEach(e=>e.hidden=!on);
+  $$('[data-spots]').forEach(e=>{e.hidden=!on;e.textContent=left===1?'Last spot at ₹99!':'Only '+left+' of '+OFFER.limit+' spots left at ₹99'});
+  PAY.plan.amt=p;PAY.plan.sub=(on?'₹99 launch offer':'₹499')+' · 2 years access · lessons + 1:1 doubt clearing'};
+applyOffer(SOLD_FALLBACK);
+if(GAS_URL)fetch(GAS_URL+'?q=offer').then(r=>r.json()).then(j=>{if(j&&j.sold!=null)applyOffer(j.sold)}).catch(()=>{});
 let payMode=null;
 const drawQr=()=>{const b=$('#qrBox');if(b.firstChild)return;const h=b.dataset.q,n=45;let bits='';for(const c of h)bits+=parseInt(c,16).toString(2).padStart(4,'0');let d='';for(let y=0;y<n;y++){let x=0;while(x<n){if(bits[y*n+x]==='1'){const s=x;while(x<n&&bits[y*n+x]==='1')x++;d+=`M${s} ${y}h${x-s}v1h-${x-s}z`}else x++}}b.innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 ${n+6} ${n+6}" shape-rendering="crispEdges" aria-hidden="true"><rect x="-3" y="-3" width="${n+6}" height="${n+6}" fill="#fff"/><path fill="#0a0a0a" d="${d}"/></svg>`};
 const setPay=k=>{payMode=k?PAY[k]:null;const p=payMode;$('#payBox').hidden=!p;$('#utrF').hidden=!p;$('#intF').hidden=!!p;$('#fUtr').required=!!p;
